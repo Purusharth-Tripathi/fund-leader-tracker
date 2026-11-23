@@ -1,127 +1,122 @@
 {
   "symbol": "IYR",
-  "cached_at": "2026-11-15T05:11:52.547935",
+  "cached_at": "2026-11-23T06:04:29.023846",
   "source": "alpha_vantage_etf_profile",
   "holdings": [
     {
       "symbol": "WELL",
       "name": "Welltower Inc",
-      "weight": 10.209999999999999
+      "weight": 10.440000000000001
     },
     {
       "symbol": "PLD",
       "name": "Prologis Inc",
-      "weight": 9.22
-    },
-    {
-      "symbol": "EQIX",
-      "name": "EQIX",
-      "weight": 4.84
-    },
-    {
-      "symbol": "DLR",
-      "name": "Digital Realty Trust Inc",
-      "weight": 4.68
+      "weight": 8.51
     },
     {
       "symbol": "SPG",
       "name": "SPG",
-      "weight": 4.6
+      "weight": 5.0
     },
     {
       "symbol": "AMT",
       "name": "American Tower Corporation",
-      "weight": 4.52
+      "weight": 4.79
     },
     {
-      "symbol": "O",
-      "name": "Realty Income Corporation",
-      "weight": 4.12
+      "symbol": "EQIX",
+      "name": "EQIX",
+      "weight": 4.61
+    },
+    {
+      "symbol": "DLR",
+      "name": "Digital Realty Trust Inc",
+      "weight": 4.38
     },
     {
       "symbol": "PSA",
       "name": "Public Storage",
-      "weight": 3.84
+      "weight": 4.24
     },
     {
-      "symbol": "VTR",
-      "name": "VTR",
-      "weight": 3.47
+      "symbol": "O",
+      "name": "Realty Income Corporation",
+      "weight": 4.19
     },
     {
       "symbol": "VMRK",
       "name": "VMRK",
-      "weight": 3.46
+      "weight": 3.52
+    },
+    {
+      "symbol": "VTR",
+      "name": "VTR",
+      "weight": 3.45
     },
     {
       "symbol": "CBRE",
       "name": "CBRE",
-      "weight": 2.97
-    },
-    {
-      "symbol": "IRM",
-      "name": "IRM",
-      "weight": 2.7199999999999998
+      "weight": 2.8400000000000003
     },
     {
       "symbol": "CCI",
       "name": "CCI",
-      "weight": 2.2800000000000002
+      "weight": 2.73
+    },
+    {
+      "symbol": "IRM",
+      "name": "IRM",
+      "weight": 2.54
     },
     {
       "symbol": "EXR",
       "name": "EXR",
-      "weight": 2.27
+      "weight": 2.52
     },
     {
       "symbol": "VICI",
       "name": "VICI",
-      "weight": 2.01
-    },
-    {
-      "symbol": "ESS",
-      "name": "ESS",
-      "weight": 1.39
+      "weight": 2.06
     },
     {
       "symbol": "SBAC",
       "name": "SBAC",
-      "weight": 1.35
+      "weight": 1.41
     },
     {
       "symbol": "HST",
       "name": "HST",
-      "weight": 1.24
+      "weight": 1.34
+    },
+    {
+      "symbol": "ESS",
+      "name": "ESS",
+      "weight": 1.3299999999999998
     },
     {
       "symbol": "KIM",
       "name": "KIM",
-      "weight": 1.2
-    },
-    {
-      "symbol": "WPC",
-      "name": "WPC",
-      "weight": 1.18
+      "weight": 1.31
     },
     {
       "symbol": "JLL",
       "name": "JLL",
+      "weight": 1.26
+    },
+    {
+      "symbol": "WPC",
+      "name": "WPC",
       "weight": 1.1400000000000001
+    },
+    {
+      "symbol": "WY",
+      "name": "WY",
+      "weight": 1.0999999999999999
     },
     {
       "symbol": "INVH",
       "name": "INVH",
-      "weight": 1.13
-    },
-    {
-      "symbol": "OHI",
-      "name": "OHI",
-      "weight": 1.1199999999999999
-    },
-    {
-      "symbol": "NLY",
-      "name": "NLY",
-      "weight": 1.1199999999999999
+      "weight": 1.0999999999999999
     },
     {
       "symbol": "SUI",
@@ -129,24 +124,34 @@
       "weight": 1.09
     },
     {
-      "symbol": "DOC",
-      "name": "DOC",
+      "symbol": "OHI",
+      "name": "OHI",
       "weight": 1.08
-    },
-    {
-      "symbol": "MAA",
-      "name": "MAA",
-      "weight": 1.08
-    },
-    {
-      "symbol": "WY",
-      "name": "WY",
-      "weight": 1.0699999999999998
     },
     {
       "symbol": "LAMR",
       "name": "LAMR",
-      "weight": 1.01
+      "weight": 1.06
+    },
+    {
+      "symbol": "MAA",
+      "name": "MAA",
+      "weight": 1.03
+    },
+    {
+      "symbol": "DOC",
+      "name": "DOC",
+      "weight": 1.02
+    },
+    {
+      "symbol": "NLY",
+      "name": "NLY",
+      "weight": 0.98
+    },
+    {
+      "symbol": "AHR",
+      "name": "AHR",
+      "weight": 0.96
     },
     {
       "symbol": "REG",
@@ -154,54 +159,59 @@
       "weight": 0.96
     },
     {
-      "symbol": "ELS",
-      "name": "ELS",
-      "weight": 0.91
-    },
-    {
-      "symbol": "AHR",
-      "name": "AHR",
-      "weight": 0.89
-    },
-    {
       "symbol": "CSGP",
       "name": "CSGP",
-      "weight": 0.89
+      "weight": 0.95
+    },
+    {
+      "symbol": "ELS",
+      "name": "ELS",
+      "weight": 0.8999999999999999
     },
     {
       "symbol": "GLPI",
       "name": "GLPI",
-      "weight": 0.88
-    },
-    {
-      "symbol": "EGP",
-      "name": "EGP",
-      "weight": 0.8500000000000001
-    },
-    {
-      "symbol": "AGNC",
-      "name": "AGNC",
-      "weight": 0.84
+      "weight": 0.86
     },
     {
       "symbol": "UDR",
       "name": "UDR",
-      "weight": 0.7799999999999999
+      "weight": 0.8
     },
     {
-      "symbol": "CPT",
-      "name": "CPT",
+      "symbol": "EGP",
+      "name": "EGP",
+      "weight": 0.79
+    },
+    {
+      "symbol": "AMH",
+      "name": "AMH",
       "weight": 0.7799999999999999
     },
     {
       "symbol": "BXP",
       "name": "BXP",
-      "weight": 0.7799999999999999
+      "weight": 0.76
     },
     {
-      "symbol": "AMH",
-      "name": "AMH",
-      "weight": 0.77
+      "symbol": "CPT",
+      "name": "CPT",
+      "weight": 0.75
+    },
+    {
+      "symbol": "AGNC",
+      "name": "AGNC",
+      "weight": 0.7100000000000001
+    },
+    {
+      "symbol": "CUBE",
+      "name": "CUBE",
+      "weight": 0.7100000000000001
+    },
+    {
+      "symbol": "BRX",
+      "name": "BRX",
+      "weight": 0.7100000000000001
     },
     {
       "symbol": "FRT",
@@ -209,54 +219,44 @@
       "weight": 0.69
     },
     {
-      "symbol": "BRX",
-      "name": "BRX",
-      "weight": 0.6799999999999999
+      "symbol": "ADC",
+      "name": "ADC",
+      "weight": 0.65
     },
     {
       "symbol": "REXR",
       "name": "REXR",
-      "weight": 0.66
-    },
-    {
-      "symbol": "ADC",
-      "name": "ADC",
-      "weight": 0.66
-    },
-    {
-      "symbol": "CUBE",
-      "name": "CUBE",
-      "weight": 0.64
+      "weight": 0.6
     },
     {
       "symbol": "NNN",
       "name": "NNN",
-      "weight": 0.63
+      "weight": 0.59
     },
     {
       "symbol": "FR",
       "name": "FR",
-      "weight": 0.63
-    },
-    {
-      "symbol": "ARE",
-      "name": "ARE",
-      "weight": 0.6
+      "weight": 0.5499999999999999
     },
     {
       "symbol": "STAG",
       "name": "STAG",
-      "weight": 0.5599999999999999
+      "weight": 0.53
+    },
+    {
+      "symbol": "ARE",
+      "name": "ARE",
+      "weight": 0.51
     },
     {
       "symbol": "HR",
       "name": "HR",
-      "weight": 0.48
+      "weight": 0.5
     },
     {
       "symbol": "VNO",
       "name": "VNO",
-      "weight": 0.44
+      "weight": 0.42
     },
     {
       "symbol": "SBRA",
@@ -264,34 +264,34 @@
       "weight": 0.38999999999999996
     },
     {
-      "symbol": "RITM",
-      "name": "RITM",
-      "weight": 0.38999999999999996
-    },
-    {
-      "symbol": "n/a",
-      "name": "n/a",
-      "weight": 0.38
-    },
-    {
-      "symbol": "STWD",
-      "name": "STWD",
-      "weight": 0.37
-    },
-    {
       "symbol": "CUZ",
       "name": "CUZ",
       "weight": 0.37
     },
     {
+      "symbol": "RITM",
+      "name": "RITM",
+      "weight": 0.36
+    },
+    {
       "symbol": "Z",
       "name": "Z",
-      "weight": 0.35000000000000003
+      "weight": 0.33999999999999997
+    },
+    {
+      "symbol": "STWD",
+      "name": "STWD",
+      "weight": 0.3
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": 0.15
     },
     {
       "symbol": "LINE",
       "name": "LINE",
-      "weight": 0.16
+      "weight": 0.15
     },
     {
       "symbol": "ZG",
@@ -301,7 +301,7 @@
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.08
+      "weight": 0.05
     },
     {
       "symbol": "n/a",
