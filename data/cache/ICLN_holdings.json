@@ -1,97 +1,102 @@
 {
   "symbol": "ICLN",
-  "cached_at": "2026-11-24T06:01:01.838066",
+  "cached_at": "2026-12-02T01:52:10.178929",
   "source": "alpha_vantage_etf_profile",
   "holdings": [
     {
-      "symbol": "NXT",
-      "name": "NXT",
-      "weight": 8.200000000000001
-    },
-    {
       "symbol": "FSLR",
       "name": "First Solar Inc",
-      "weight": 7.779999999999999
+      "weight": 7.960000000000001
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 7.380000000000001
+      "weight": 7.7700000000000005
+    },
+    {
+      "symbol": "NXT",
+      "name": "NXT",
+      "weight": 7.26
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 6.18
+      "weight": 6.76
     },
     {
       "symbol": "BE",
       "name": "BE",
-      "weight": 5.46
+      "weight": 5.2
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 4.02
+      "weight": 4.05
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 3.34
+      "weight": 3.19
     },
     {
       "symbol": "ORA",
       "name": "ORA",
-      "weight": 3.1300000000000003
+      "weight": 3.1399999999999997
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 2.92
+      "weight": 2.94
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 2.44
+      "weight": 2.55
     },
     {
       "symbol": "ENPH",
       "name": "Enphase Energy Inc",
-      "weight": 2.34
+      "weight": 2.18
     },
     {
       "symbol": "CWEN",
       "name": "CWEN",
-      "weight": 2.18
+      "weight": 2.16
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 2.1399999999999997
+      "weight": 2.15
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 2.09
+      "weight": 2.08
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 2.03
+      "weight": 2.08
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 1.69
+      "weight": 1.73
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 1.55
+      "weight": 1.58
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 1.52
+      "weight": 1.51
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": 1.49
     },
     {
       "symbol": "n/a",
@@ -101,42 +106,42 @@
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 1.34
-    },
-    {
-      "symbol": "n/a",
-      "name": "n/a",
-      "weight": 1.18
+      "weight": 1.32
     },
     {
       "symbol": "PLUG",
       "name": "PLUG",
-      "weight": 1.13
+      "weight": 1.06
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": 1.03
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": 0.98
     },
     {
       "symbol": "SEDG",
       "name": "SolarEdge Technologies Inc",
-      "weight": 1.02
+      "weight": 0.91
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 1.01
+      "weight": 0.8999999999999999
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.96
-    },
-    {
-      "symbol": "n/a",
-      "name": "n/a",
-      "weight": 0.9299999999999999
+      "weight": 0.89
     },
     {
       "symbol": "SHLS",
       "name": "SHLS",
-      "weight": 0.91
+      "weight": 0.89
     },
     {
       "symbol": "n/a",
@@ -146,32 +151,32 @@
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.86
+      "weight": 0.8699999999999999
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.83
+      "weight": 0.8099999999999999
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.7799999999999999
+      "weight": 0.75
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.73
+      "weight": 0.69
+    },
+    {
+      "symbol": "BEPC",
+      "name": "BEPC",
+      "weight": 0.66
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.72
-    },
-    {
-      "symbol": "GPRE",
-      "name": "GPRE",
-      "weight": 0.6799999999999999
+      "weight": 0.66
     },
     {
       "symbol": "n/a",
@@ -189,9 +194,14 @@
       "weight": 0.63
     },
     {
-      "symbol": "BEPC",
-      "name": "BEPC",
-      "weight": 0.63
+      "symbol": "GPRE",
+      "name": "GPRE",
+      "weight": 0.61
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": 0.6
     },
     {
       "symbol": "n/a",
@@ -201,47 +211,42 @@
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.58
-    },
-    {
-      "symbol": "n/a",
-      "name": "n/a",
-      "weight": 0.5700000000000001
-    },
-    {
-      "symbol": "n/a",
-      "name": "n/a",
-      "weight": 0.51
+      "weight": 0.52
     },
     {
       "symbol": "ARRY",
       "name": "ARRY",
-      "weight": 0.49
-    },
-    {
-      "symbol": "n/a",
-      "name": "n/a",
       "weight": 0.48
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.47000000000000003
+      "weight": 0.45999999999999996
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.43
+      "weight": 0.44999999999999996
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.4
+      "weight": 0.41000000000000003
     },
     {
       "symbol": "RNW",
       "name": "RNW",
+      "weight": 0.4
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
       "weight": 0.38
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": 0.37
     },
     {
       "symbol": "n/a",
@@ -256,22 +261,12 @@
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.33
+      "weight": 0.35000000000000003
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.33
-    },
-    {
-      "symbol": "n/a",
-      "name": "n/a",
-      "weight": 0.33
-    },
-    {
-      "symbol": "n/a",
-      "name": "n/a",
-      "weight": 0.33
+      "weight": 0.33999999999999997
     },
     {
       "symbol": "n/a",
@@ -286,7 +281,7 @@
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.31
+      "weight": 0.32
     },
     {
       "symbol": "n/a",
@@ -296,7 +291,12 @@
     {
       "symbol": "GEVO",
       "name": "GEVO",
-      "weight": 0.3
+      "weight": 0.31
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": 0.31
     },
     {
       "symbol": "n/a",
@@ -304,24 +304,19 @@
       "weight": 0.3
     },
     {
-      "symbol": "CSIQ",
-      "name": "CSIQ",
-      "weight": 0.27999999999999997
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": 0.3
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.26
+      "weight": 0.27
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.25
-    },
-    {
-      "symbol": "n/a",
-      "name": "n/a",
-      "weight": 0.25
+      "weight": 0.27
     },
     {
       "symbol": "n/a",
@@ -331,12 +326,7 @@
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.24
-    },
-    {
-      "symbol": "n/a",
-      "name": "n/a",
-      "weight": 0.24
+      "weight": 0.25
     },
     {
       "symbol": "n/a",
@@ -349,14 +339,19 @@
       "weight": 0.22999999999999998
     },
     {
-      "symbol": "TE",
-      "name": "TE",
-      "weight": 0.22
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": 0.22999999999999998
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.22
+      "weight": 0.22999999999999998
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": 0.22999999999999998
     },
     {
       "symbol": "n/a",
@@ -379,14 +374,24 @@
       "weight": 0.2
     },
     {
-      "symbol": "n/a",
-      "name": "n/a",
-      "weight": 0.2
+      "symbol": "TE",
+      "name": "TE",
+      "weight": 0.19
+    },
+    {
+      "symbol": "CSIQ",
+      "name": "CSIQ",
+      "weight": 0.19
     },
     {
       "symbol": "JKS",
       "name": "JKS",
-      "weight": 0.19
+      "weight": 0.18
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": 0.18
     },
     {
       "symbol": "n/a",
@@ -401,17 +406,12 @@
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.16999999999999998
+      "weight": 0.16
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.16999999999999998
-    },
-    {
-      "symbol": "n/a",
-      "name": "n/a",
-      "weight": 0.16999999999999998
+      "weight": 0.16
     },
     {
       "symbol": "n/a",
@@ -436,7 +436,7 @@
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.15
+      "weight": 0.13999999999999999
     },
     {
       "symbol": "n/a",
@@ -446,7 +446,7 @@
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.12
+      "weight": 0.13
     },
     {
       "symbol": "n/a",
@@ -461,7 +461,7 @@
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.11
+      "weight": 0.1
     },
     {
       "symbol": "n/a",
@@ -486,7 +486,7 @@
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.08
+      "weight": 0.09
     },
     {
       "symbol": "n/a",
@@ -506,7 +506,7 @@
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.08
+      "weight": 0.06999999999999999
     },
     {
       "symbol": "n/a",
@@ -526,7 +526,7 @@
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.05
+      "weight": 0.04
     },
     {
       "symbol": "n/a",
@@ -556,16 +556,6 @@
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.02
-    },
-    {
-      "symbol": "n/a",
-      "name": "n/a",
-      "weight": 0.02
-    },
-    {
-      "symbol": "n/a",
-      "name": "n/a",
       "weight": 0.01
     },
     {
@@ -577,6 +567,86 @@
       "symbol": "n/a",
       "name": "n/a",
       "weight": 0.01
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": 0.0
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": 0.0
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": 0.0
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": 0.0
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": 0.0
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": 0.0
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": 0.0
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": 0.0
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": 0.0
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": 0.0
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": 0.0
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": 0.0
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": 0.0
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": 0.0
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": 0.0
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": 0.0
     },
     {
       "symbol": "n/a",
@@ -666,7 +736,7 @@
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": -0.02
+      "weight": -0.01
     },
     {
       "symbol": "n/a",
@@ -676,12 +746,12 @@
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": -0.11
+      "weight": -0.13
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": -0.4
+      "weight": -0.43
     }
   ]
 }

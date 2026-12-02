@@ -1,0 +1,1351 @@
+{
+  "run_timestamp": "2026-12-02T09:49:18.801130",
+  "review_date": "2026-12-02",
+  "workflow": "review",
+  "alpha_vantage_usage": {
+    "workflow": "review",
+    "live_calls_allowed": false,
+    "api_key_present": true,
+    "daily_budget": 25,
+    "consumed_today": 1,
+    "remaining_today": 24,
+    "attempted_this_run": 0,
+    "blocked_this_run": 0,
+    "successful_this_run": 0,
+    "failed_this_run": 0,
+    "rate_limited": false
+  },
+  "summary": {
+    "sectors_analyzed": 3,
+    "total_leaders": 3,
+    "recommendations_generated": 3,
+    "switches": 0,
+    "fallbacks": 0,
+    "stale_sectors": 3,
+    "cache_miss_sectors": 0
+  },
+  "portfolio_plan": {
+    "target_weight_per_sector_pct": 33.33,
+    "actionable_trades": [],
+    "actionable_sector_count": 0
+  },
+  "sectors": [
+    {
+      "sector": "Aerospace & Defense",
+      "action": "hold",
+      "action_reason": "Current active leader remains in force.",
+      "target_symbol": "GE",
+      "target_name": "General Electric Company",
+      "target_kind": "stock",
+      "review_status": "active",
+      "candidate_symbol": "GE",
+      "candidate_name": "General Electric Company",
+      "candidate_score": 9.7375,
+      "candidate_prevalence": 80.0,
+      "candidate_avg_weight": 9.7375,
+      "previous_symbol": "GE",
+      "previous_name": "General Electric Company",
+      "previous_kind": "stock",
+      "pending_symbol": null,
+      "pending_name": null,
+      "pending_confirmations": 0,
+      "confirmation_required": 2,
+      "significant_change": false,
+      "rebalance_due": true,
+      "data_status": "stale_cache",
+      "sector_freshness": {
+        "data_status": "stale_cache",
+        "freshness": "stale",
+        "coverage_ratio": "5/5",
+        "avg_age_hours": 187.69,
+        "stale_etfs": 5,
+        "live_etfs": 0,
+        "cache_miss_etfs": 0
+      },
+      "evidence": {
+        "leaders_considered": [
+          {
+            "symbol": "GE",
+            "name": "General Electric Company",
+            "times_held": 4,
+            "total_weight": 38.95,
+            "avg_weight": 9.7375,
+            "prevalence": 80.0
+          },
+          {
+            "symbol": "RTX",
+            "name": "Raytheon Technologies Corporation",
+            "times_held": 5,
+            "total_weight": 42.68,
+            "avg_weight": 8.536,
+            "prevalence": 100.0
+          },
+          {
+            "symbol": "LMT",
+            "name": "Lockheed Martin Corporation",
+            "times_held": 5,
+            "total_weight": 27.939999999999998,
+            "avg_weight": 5.587999999999999,
+            "prevalence": 100.0
+          },
+          {
+            "symbol": "BA",
+            "name": "Boeing Company",
+            "times_held": 4,
+            "total_weight": 18.599999999999998,
+            "avg_weight": 4.6499999999999995,
+            "prevalence": 80.0
+          },
+          {
+            "symbol": "GD",
+            "name": "General Dynamics Corporation",
+            "times_held": 5,
+            "total_weight": 23.02,
+            "avg_weight": 4.604,
+            "prevalence": 100.0
+          }
+        ],
+        "selected_mode": "keep_active",
+        "etf_freshness": {
+          "SHLD": {
+            "symbol": "SHLD",
+            "source": "alpha_vantage_etf_profile",
+            "data_status": "stale_cache",
+            "cached_at": "2026-11-24T06:00:04.884751",
+            "age_hours": 187.7,
+            "age_days": 7.82,
+            "freshness": "stale",
+            "ttl_hours": 168,
+            "holdings_count": 54
+          },
+          "DFEN": {
+            "symbol": "DFEN",
+            "source": "alpha_vantage_etf_profile",
+            "data_status": "stale_cache",
+            "cached_at": "2026-11-24T06:00:18.498585",
+            "age_hours": 187.7,
+            "age_days": 7.82,
+            "freshness": "stale",
+            "ttl_hours": 168,
+            "holdings_count": 57
+          },
+          "ITA": {
+            "symbol": "ITA",
+            "source": "alpha_vantage_etf_profile",
+            "data_status": "stale_cache",
+            "cached_at": "2026-11-24T06:00:31.903852",
+            "age_hours": 187.69,
+            "age_days": 7.82,
+            "freshness": "stale",
+            "ttl_hours": 168,
+            "holdings_count": 53
+          },
+          "PPA": {
+            "symbol": "PPA",
+            "source": "alpha_vantage_etf_profile",
+            "data_status": "stale_cache",
+            "cached_at": "2026-11-24T06:00:44.863028",
+            "age_hours": 187.69,
+            "age_days": 7.82,
+            "freshness": "stale",
+            "ttl_hours": 168,
+            "holdings_count": 70
+          },
+          "XAR": {
+            "symbol": "XAR",
+            "source": "alpha_vantage_etf_profile",
+            "data_status": "stale_cache",
+            "cached_at": "2026-11-24T06:00:57.785290",
+            "age_hours": 187.69,
+            "age_days": 7.82,
+            "freshness": "stale",
+            "ttl_hours": 168,
+            "holdings_count": 51
+          }
+        },
+        "fetch_mode": "cache_only"
+      }
+    },
+    {
+      "sector": "Renewable Energy",
+      "action": "watch",
+      "action_reason": "Candidate leader changed, but confirmation/monthly switch rules are not fully met yet.",
+      "target_symbol": "BE",
+      "target_name": "BE",
+      "target_kind": "stock",
+      "review_status": "pending_confirmation",
+      "candidate_symbol": "NXT",
+      "candidate_name": "NXT",
+      "candidate_score": 6.084,
+      "candidate_prevalence": 100.0,
+      "candidate_avg_weight": 6.084,
+      "previous_symbol": "BE",
+      "previous_name": "BE",
+      "previous_kind": "stock",
+      "pending_symbol": "NXT",
+      "pending_name": "NXT",
+      "pending_confirmations": 1,
+      "confirmation_required": 2,
+      "significant_change": true,
+      "rebalance_due": true,
+      "data_status": "stale_cache",
+      "sector_freshness": {
+        "data_status": "stale_cache",
+        "freshness": "stale",
+        "coverage_ratio": "5/5",
+        "avg_age_hours": 187.71,
+        "stale_etfs": 5,
+        "live_etfs": 0,
+        "cache_miss_etfs": 0
+      },
+      "evidence": {
+        "leaders_considered": [
+          {
+            "symbol": "NXT",
+            "name": "NXT",
+            "times_held": 5,
+            "total_weight": 30.419999999999998,
+            "avg_weight": 6.084,
+            "prevalence": 100.0
+          },
+          {
+            "symbol": "FSLR",
+            "name": "First Solar Inc",
+            "times_held": 5,
+            "total_weight": 24.92,
+            "avg_weight": 4.984,
+            "prevalence": 100.0
+          },
+          {
+            "symbol": "TSLA",
+            "name": "Tesla Inc",
+            "times_held": 3,
+            "total_weight": 14.81,
+            "avg_weight": 4.9366666666666665,
+            "prevalence": 60.0
+          },
+          {
+            "symbol": "BE",
+            "name": "BE",
+            "times_held": 4,
+            "total_weight": 17.84,
+            "avg_weight": 4.46,
+            "prevalence": 80.0
+          },
+          {
+            "symbol": "RUN",
+            "name": "Sunrun Inc",
+            "times_held": 3,
+            "total_weight": 8.600000000000001,
+            "avg_weight": 2.866666666666667,
+            "prevalence": 60.0
+          }
+        ],
+        "selected_mode": "pending_confirmation",
+        "etf_freshness": {
+          "ICLN": {
+            "symbol": "ICLN",
+            "source": "alpha_vantage_etf_profile",
+            "data_status": "stale_cache",
+            "cached_at": "2026-11-24T06:01:01.838066",
+            "age_hours": 187.71,
+            "age_days": 7.82,
+            "freshness": "stale",
+            "ttl_hours": 168,
+            "holdings_count": 136
+          },
+          "PBW": {
+            "symbol": "PBW",
+            "source": "alpha_vantage_etf_profile",
+            "data_status": "stale_cache",
+            "cached_at": "2026-11-24T06:01:14.844457",
+            "age_hours": 187.71,
+            "age_days": 7.82,
+            "freshness": "stale",
+            "ttl_hours": 168,
+            "holdings_count": 76
+          },
+          "TAN": {
+            "symbol": "TAN",
+            "source": "alpha_vantage_etf_profile",
+            "data_status": "stale_cache",
+            "cached_at": "2026-11-24T06:01:28.258222",
+            "age_hours": 187.71,
+            "age_days": 7.82,
+            "freshness": "stale",
+            "ttl_hours": 168,
+            "holdings_count": 45
+          },
+          "QCLN": {
+            "symbol": "QCLN",
+            "source": "alpha_vantage_etf_profile",
+            "data_status": "stale_cache",
+            "cached_at": "2026-11-24T06:01:41.575877",
+            "age_hours": 187.7,
+            "age_days": 7.82,
+            "freshness": "stale",
+            "ttl_hours": 168,
+            "holdings_count": 61
+          },
+          "CNRG": {
+            "symbol": "CNRG",
+            "source": "alpha_vantage_etf_profile",
+            "data_status": "stale_cache",
+            "cached_at": "2026-11-24T06:01:54.933111",
+            "age_hours": 187.7,
+            "age_days": 7.82,
+            "freshness": "stale",
+            "ttl_hours": 168,
+            "holdings_count": 39
+          }
+        },
+        "fetch_mode": "cache_only"
+      }
+    },
+    {
+      "sector": "Healthcare & Biotech",
+      "action": "hold",
+      "action_reason": "Current active leader remains in force.",
+      "target_symbol": "LLY",
+      "target_name": "Eli Lilly and Company",
+      "target_kind": "stock",
+      "review_status": "active",
+      "candidate_symbol": "LLY",
+      "candidate_name": "Eli Lilly and Company",
+      "candidate_score": 13.7933,
+      "candidate_prevalence": 60.0,
+      "candidate_avg_weight": 13.7933,
+      "previous_symbol": "LLY",
+      "previous_name": "Eli Lilly and Company",
+      "previous_kind": "stock",
+      "pending_symbol": null,
+      "pending_name": null,
+      "pending_confirmations": 0,
+      "confirmation_required": 2,
+      "significant_change": false,
+      "rebalance_due": true,
+      "data_status": "stale_cache",
+      "sector_freshness": {
+        "data_status": "stale_cache",
+        "freshness": "stale",
+        "coverage_ratio": "5/5",
+        "avg_age_hours": 187.7,
+        "stale_etfs": 5,
+        "live_etfs": 0,
+        "cache_miss_etfs": 0
+      },
+      "evidence": {
+        "leaders_considered": [
+          {
+            "symbol": "LLY",
+            "name": "Eli Lilly and Company",
+            "times_held": 3,
+            "total_weight": 41.38,
+            "avg_weight": 13.793333333333335,
+            "prevalence": 60.0
+          },
+          {
+            "symbol": "JNJ",
+            "name": "Johnson & Johnson",
+            "times_held": 3,
+            "total_weight": 25.650000000000002,
+            "avg_weight": 8.55,
+            "prevalence": 60.0
+          },
+          {
+            "symbol": "ABBV",
+            "name": "AbbVie Inc",
+            "times_held": 4,
+            "total_weight": 21.27,
+            "avg_weight": 5.3175,
+            "prevalence": 80.0
+          },
+          {
+            "symbol": "MRK",
+            "name": "Merck & Co Inc",
+            "times_held": 3,
+            "total_weight": 14.25,
+            "avg_weight": 4.75,
+            "prevalence": 60.0
+          },
+          {
+            "symbol": "UNH",
+            "name": "UnitedHealth Group Inc",
+            "times_held": 3,
+            "total_weight": 13.790000000000001,
+            "avg_weight": 4.596666666666667,
+            "prevalence": 60.0
+          }
+        ],
+        "selected_mode": "keep_active",
+        "etf_freshness": {
+          "VHT": {
+            "symbol": "VHT",
+            "source": "alpha_vantage_etf_profile",
+            "data_status": "stale_cache",
+            "cached_at": "2026-11-24T06:01:59.380994",
+            "age_hours": 187.71,
+            "age_days": 7.82,
+            "freshness": "stale",
+            "ttl_hours": 168,
+            "holdings_count": 418
+          },
+          "XBI": {
+            "symbol": "XBI",
+            "source": "alpha_vantage_etf_profile",
+            "data_status": "stale_cache",
+            "cached_at": "2026-11-24T06:02:12.654147",
+            "age_hours": 187.71,
+            "age_days": 7.82,
+            "freshness": "stale",
+            "ttl_hours": 168,
+            "holdings_count": 166
+          },
+          "XLV": {
+            "symbol": "XLV",
+            "source": "alpha_vantage_etf_profile",
+            "data_status": "stale_cache",
+            "cached_at": "2026-11-24T06:02:26.037019",
+            "age_hours": 187.7,
+            "age_days": 7.82,
+            "freshness": "stale",
+            "ttl_hours": 168,
+            "holdings_count": 64
+          },
+          "IBB": {
+            "symbol": "IBB",
+            "source": "alpha_vantage_etf_profile",
+            "data_status": "stale_cache",
+            "cached_at": "2026-11-24T06:02:39.099522",
+            "age_hours": 187.7,
+            "age_days": 7.82,
+            "freshness": "stale",
+            "ttl_hours": 168,
+            "holdings_count": 247
+          },
+          "IXJ": {
+            "symbol": "IXJ",
+            "source": "alpha_vantage_etf_profile",
+            "data_status": "stale_cache",
+            "cached_at": "2026-11-24T06:02:52.497469",
+            "age_hours": 187.7,
+            "age_days": 7.82,
+            "freshness": "stale",
+            "ttl_hours": 168,
+            "holdings_count": 123
+          }
+        },
+        "fetch_mode": "cache_only"
+      }
+    }
+  ],
+  "results": {
+    "Aerospace & Defense": {
+      "funds": [
+        "SHLD",
+        "DFEN",
+        "ITA",
+        "PPA",
+        "XAR"
+      ],
+      "top_leader": {
+        "symbol": "GE",
+        "name": "General Electric Company",
+        "times_held": 4,
+        "total_weight": 38.95,
+        "avg_weight": 9.7375,
+        "prevalence": 80.0
+      },
+      "leaders": [
+        {
+          "symbol": "GE",
+          "name": "General Electric Company",
+          "times_held": 4,
+          "total_weight": 38.95,
+          "avg_weight": 9.7375,
+          "prevalence": 80.0
+        },
+        {
+          "symbol": "RTX",
+          "name": "Raytheon Technologies Corporation",
+          "times_held": 5,
+          "total_weight": 42.68,
+          "avg_weight": 8.536,
+          "prevalence": 100.0
+        },
+        {
+          "symbol": "LMT",
+          "name": "Lockheed Martin Corporation",
+          "times_held": 5,
+          "total_weight": 27.939999999999998,
+          "avg_weight": 5.587999999999999,
+          "prevalence": 100.0
+        },
+        {
+          "symbol": "BA",
+          "name": "Boeing Company",
+          "times_held": 4,
+          "total_weight": 18.599999999999998,
+          "avg_weight": 4.6499999999999995,
+          "prevalence": 80.0
+        },
+        {
+          "symbol": "GD",
+          "name": "General Dynamics Corporation",
+          "times_held": 5,
+          "total_weight": 23.02,
+          "avg_weight": 4.604,
+          "prevalence": 100.0
+        },
+        {
+          "symbol": "NOC",
+          "name": "Northrop Grumman Corporation",
+          "times_held": 5,
+          "total_weight": 22.85,
+          "avg_weight": 4.57,
+          "prevalence": 100.0
+        },
+        {
+          "symbol": "HONA",
+          "name": "HONA",
+          "times_held": 3,
+          "total_weight": 11.549999999999999,
+          "avg_weight": 3.8499999999999996,
+          "prevalence": 60.0
+        },
+        {
+          "symbol": "LHX",
+          "name": "LHX",
+          "times_held": 4,
+          "total_weight": 14.91,
+          "avg_weight": 3.7275,
+          "prevalence": 80.0
+        },
+        {
+          "symbol": "TDG",
+          "name": "TDG",
+          "times_held": 4,
+          "total_weight": 12.9,
+          "avg_weight": 3.225,
+          "prevalence": 80.0
+        },
+        {
+          "symbol": "HWM",
+          "name": "HWM",
+          "times_held": 4,
+          "total_weight": 11.929999999999998,
+          "avg_weight": 2.9824999999999995,
+          "prevalence": 80.0
+        }
+      ],
+      "decision": {
+        "sector": "Aerospace & Defense",
+        "action": "hold",
+        "action_reason": "Current active leader remains in force.",
+        "target_symbol": "GE",
+        "target_name": "General Electric Company",
+        "target_kind": "stock",
+        "review_status": "active",
+        "candidate_symbol": "GE",
+        "candidate_name": "General Electric Company",
+        "candidate_score": 9.7375,
+        "candidate_prevalence": 80.0,
+        "candidate_avg_weight": 9.7375,
+        "previous_symbol": "GE",
+        "previous_name": "General Electric Company",
+        "previous_kind": "stock",
+        "pending_symbol": null,
+        "pending_name": null,
+        "pending_confirmations": 0,
+        "confirmation_required": 2,
+        "significant_change": false,
+        "rebalance_due": true,
+        "data_status": "stale_cache",
+        "sector_freshness": {
+          "data_status": "stale_cache",
+          "freshness": "stale",
+          "coverage_ratio": "5/5",
+          "avg_age_hours": 187.69,
+          "stale_etfs": 5,
+          "live_etfs": 0,
+          "cache_miss_etfs": 0
+        },
+        "evidence": {
+          "leaders_considered": [
+            {
+              "symbol": "GE",
+              "name": "General Electric Company",
+              "times_held": 4,
+              "total_weight": 38.95,
+              "avg_weight": 9.7375,
+              "prevalence": 80.0
+            },
+            {
+              "symbol": "RTX",
+              "name": "Raytheon Technologies Corporation",
+              "times_held": 5,
+              "total_weight": 42.68,
+              "avg_weight": 8.536,
+              "prevalence": 100.0
+            },
+            {
+              "symbol": "LMT",
+              "name": "Lockheed Martin Corporation",
+              "times_held": 5,
+              "total_weight": 27.939999999999998,
+              "avg_weight": 5.587999999999999,
+              "prevalence": 100.0
+            },
+            {
+              "symbol": "BA",
+              "name": "Boeing Company",
+              "times_held": 4,
+              "total_weight": 18.599999999999998,
+              "avg_weight": 4.6499999999999995,
+              "prevalence": 80.0
+            },
+            {
+              "symbol": "GD",
+              "name": "General Dynamics Corporation",
+              "times_held": 5,
+              "total_weight": 23.02,
+              "avg_weight": 4.604,
+              "prevalence": 100.0
+            }
+          ],
+          "selected_mode": "keep_active",
+          "etf_freshness": {
+            "SHLD": {
+              "symbol": "SHLD",
+              "source": "alpha_vantage_etf_profile",
+              "data_status": "stale_cache",
+              "cached_at": "2026-11-24T06:00:04.884751",
+              "age_hours": 187.7,
+              "age_days": 7.82,
+              "freshness": "stale",
+              "ttl_hours": 168,
+              "holdings_count": 54
+            },
+            "DFEN": {
+              "symbol": "DFEN",
+              "source": "alpha_vantage_etf_profile",
+              "data_status": "stale_cache",
+              "cached_at": "2026-11-24T06:00:18.498585",
+              "age_hours": 187.7,
+              "age_days": 7.82,
+              "freshness": "stale",
+              "ttl_hours": 168,
+              "holdings_count": 57
+            },
+            "ITA": {
+              "symbol": "ITA",
+              "source": "alpha_vantage_etf_profile",
+              "data_status": "stale_cache",
+              "cached_at": "2026-11-24T06:00:31.903852",
+              "age_hours": 187.69,
+              "age_days": 7.82,
+              "freshness": "stale",
+              "ttl_hours": 168,
+              "holdings_count": 53
+            },
+            "PPA": {
+              "symbol": "PPA",
+              "source": "alpha_vantage_etf_profile",
+              "data_status": "stale_cache",
+              "cached_at": "2026-11-24T06:00:44.863028",
+              "age_hours": 187.69,
+              "age_days": 7.82,
+              "freshness": "stale",
+              "ttl_hours": 168,
+              "holdings_count": 70
+            },
+            "XAR": {
+              "symbol": "XAR",
+              "source": "alpha_vantage_etf_profile",
+              "data_status": "stale_cache",
+              "cached_at": "2026-11-24T06:00:57.785290",
+              "age_hours": 187.69,
+              "age_days": 7.82,
+              "freshness": "stale",
+              "ttl_hours": 168,
+              "holdings_count": 51
+            }
+          },
+          "fetch_mode": "cache_only"
+        }
+      },
+      "holdings_count": 285,
+      "etf_freshness": {
+        "SHLD": {
+          "symbol": "SHLD",
+          "source": "alpha_vantage_etf_profile",
+          "data_status": "stale_cache",
+          "cached_at": "2026-11-24T06:00:04.884751",
+          "age_hours": 187.7,
+          "age_days": 7.82,
+          "freshness": "stale",
+          "ttl_hours": 168,
+          "holdings_count": 54
+        },
+        "DFEN": {
+          "symbol": "DFEN",
+          "source": "alpha_vantage_etf_profile",
+          "data_status": "stale_cache",
+          "cached_at": "2026-11-24T06:00:18.498585",
+          "age_hours": 187.7,
+          "age_days": 7.82,
+          "freshness": "stale",
+          "ttl_hours": 168,
+          "holdings_count": 57
+        },
+        "ITA": {
+          "symbol": "ITA",
+          "source": "alpha_vantage_etf_profile",
+          "data_status": "stale_cache",
+          "cached_at": "2026-11-24T06:00:31.903852",
+          "age_hours": 187.69,
+          "age_days": 7.82,
+          "freshness": "stale",
+          "ttl_hours": 168,
+          "holdings_count": 53
+        },
+        "PPA": {
+          "symbol": "PPA",
+          "source": "alpha_vantage_etf_profile",
+          "data_status": "stale_cache",
+          "cached_at": "2026-11-24T06:00:44.863028",
+          "age_hours": 187.69,
+          "age_days": 7.82,
+          "freshness": "stale",
+          "ttl_hours": 168,
+          "holdings_count": 70
+        },
+        "XAR": {
+          "symbol": "XAR",
+          "source": "alpha_vantage_etf_profile",
+          "data_status": "stale_cache",
+          "cached_at": "2026-11-24T06:00:57.785290",
+          "age_hours": 187.69,
+          "age_days": 7.82,
+          "freshness": "stale",
+          "ttl_hours": 168,
+          "holdings_count": 51
+        }
+      },
+      "sector_freshness": {
+        "data_status": "stale_cache",
+        "freshness": "stale",
+        "coverage_ratio": "5/5",
+        "avg_age_hours": 187.69,
+        "stale_etfs": 5,
+        "live_etfs": 0,
+        "cache_miss_etfs": 0
+      }
+    },
+    "Renewable Energy": {
+      "funds": [
+        "ICLN",
+        "PBW",
+        "TAN",
+        "QCLN",
+        "CNRG"
+      ],
+      "top_leader": {
+        "symbol": "NXT",
+        "name": "NXT",
+        "times_held": 5,
+        "total_weight": 30.419999999999998,
+        "avg_weight": 6.084,
+        "prevalence": 100.0
+      },
+      "leaders": [
+        {
+          "symbol": "NXT",
+          "name": "NXT",
+          "times_held": 5,
+          "total_weight": 30.419999999999998,
+          "avg_weight": 6.084,
+          "prevalence": 100.0
+        },
+        {
+          "symbol": "FSLR",
+          "name": "First Solar Inc",
+          "times_held": 5,
+          "total_weight": 24.92,
+          "avg_weight": 4.984,
+          "prevalence": 100.0
+        },
+        {
+          "symbol": "TSLA",
+          "name": "Tesla Inc",
+          "times_held": 3,
+          "total_weight": 14.81,
+          "avg_weight": 4.9366666666666665,
+          "prevalence": 60.0
+        },
+        {
+          "symbol": "BE",
+          "name": "BE",
+          "times_held": 4,
+          "total_weight": 17.84,
+          "avg_weight": 4.46,
+          "prevalence": 80.0
+        },
+        {
+          "symbol": "RUN",
+          "name": "Sunrun Inc",
+          "times_held": 3,
+          "total_weight": 8.600000000000001,
+          "avg_weight": 2.866666666666667,
+          "prevalence": 60.0
+        },
+        {
+          "symbol": "CWEN",
+          "name": "CWEN",
+          "times_held": 3,
+          "total_weight": 8.510000000000002,
+          "avg_weight": 2.8366666666666673,
+          "prevalence": 60.0
+        },
+        {
+          "symbol": "SHLS",
+          "name": "SHLS",
+          "times_held": 3,
+          "total_weight": 8.030000000000001,
+          "avg_weight": 2.676666666666667,
+          "prevalence": 60.0
+        },
+        {
+          "symbol": "ENPH",
+          "name": "Enphase Energy Inc",
+          "times_held": 5,
+          "total_weight": 12.629999999999999,
+          "avg_weight": 2.526,
+          "prevalence": 100.0
+        },
+        {
+          "symbol": "ORA",
+          "name": "ORA",
+          "times_held": 4,
+          "total_weight": 10.080000000000002,
+          "avg_weight": 2.5200000000000005,
+          "prevalence": 80.0
+        },
+        {
+          "symbol": "ARRY",
+          "name": "ARRY",
+          "times_held": 3,
+          "total_weight": 7.07,
+          "avg_weight": 2.356666666666667,
+          "prevalence": 60.0
+        }
+      ],
+      "decision": {
+        "sector": "Renewable Energy",
+        "action": "watch",
+        "action_reason": "Candidate leader changed, but confirmation/monthly switch rules are not fully met yet.",
+        "target_symbol": "BE",
+        "target_name": "BE",
+        "target_kind": "stock",
+        "review_status": "pending_confirmation",
+        "candidate_symbol": "NXT",
+        "candidate_name": "NXT",
+        "candidate_score": 6.084,
+        "candidate_prevalence": 100.0,
+        "candidate_avg_weight": 6.084,
+        "previous_symbol": "BE",
+        "previous_name": "BE",
+        "previous_kind": "stock",
+        "pending_symbol": "NXT",
+        "pending_name": "NXT",
+        "pending_confirmations": 1,
+        "confirmation_required": 2,
+        "significant_change": true,
+        "rebalance_due": true,
+        "data_status": "stale_cache",
+        "sector_freshness": {
+          "data_status": "stale_cache",
+          "freshness": "stale",
+          "coverage_ratio": "5/5",
+          "avg_age_hours": 187.71,
+          "stale_etfs": 5,
+          "live_etfs": 0,
+          "cache_miss_etfs": 0
+        },
+        "evidence": {
+          "leaders_considered": [
+            {
+              "symbol": "NXT",
+              "name": "NXT",
+              "times_held": 5,
+              "total_weight": 30.419999999999998,
+              "avg_weight": 6.084,
+              "prevalence": 100.0
+            },
+            {
+              "symbol": "FSLR",
+              "name": "First Solar Inc",
+              "times_held": 5,
+              "total_weight": 24.92,
+              "avg_weight": 4.984,
+              "prevalence": 100.0
+            },
+            {
+              "symbol": "TSLA",
+              "name": "Tesla Inc",
+              "times_held": 3,
+              "total_weight": 14.81,
+              "avg_weight": 4.9366666666666665,
+              "prevalence": 60.0
+            },
+            {
+              "symbol": "BE",
+              "name": "BE",
+              "times_held": 4,
+              "total_weight": 17.84,
+              "avg_weight": 4.46,
+              "prevalence": 80.0
+            },
+            {
+              "symbol": "RUN",
+              "name": "Sunrun Inc",
+              "times_held": 3,
+              "total_weight": 8.600000000000001,
+              "avg_weight": 2.866666666666667,
+              "prevalence": 60.0
+            }
+          ],
+          "selected_mode": "pending_confirmation",
+          "etf_freshness": {
+            "ICLN": {
+              "symbol": "ICLN",
+              "source": "alpha_vantage_etf_profile",
+              "data_status": "stale_cache",
+              "cached_at": "2026-11-24T06:01:01.838066",
+              "age_hours": 187.71,
+              "age_days": 7.82,
+              "freshness": "stale",
+              "ttl_hours": 168,
+              "holdings_count": 136
+            },
+            "PBW": {
+              "symbol": "PBW",
+              "source": "alpha_vantage_etf_profile",
+              "data_status": "stale_cache",
+              "cached_at": "2026-11-24T06:01:14.844457",
+              "age_hours": 187.71,
+              "age_days": 7.82,
+              "freshness": "stale",
+              "ttl_hours": 168,
+              "holdings_count": 76
+            },
+            "TAN": {
+              "symbol": "TAN",
+              "source": "alpha_vantage_etf_profile",
+              "data_status": "stale_cache",
+              "cached_at": "2026-11-24T06:01:28.258222",
+              "age_hours": 187.71,
+              "age_days": 7.82,
+              "freshness": "stale",
+              "ttl_hours": 168,
+              "holdings_count": 45
+            },
+            "QCLN": {
+              "symbol": "QCLN",
+              "source": "alpha_vantage_etf_profile",
+              "data_status": "stale_cache",
+              "cached_at": "2026-11-24T06:01:41.575877",
+              "age_hours": 187.7,
+              "age_days": 7.82,
+              "freshness": "stale",
+              "ttl_hours": 168,
+              "holdings_count": 61
+            },
+            "CNRG": {
+              "symbol": "CNRG",
+              "source": "alpha_vantage_etf_profile",
+              "data_status": "stale_cache",
+              "cached_at": "2026-11-24T06:01:54.933111",
+              "age_hours": 187.7,
+              "age_days": 7.82,
+              "freshness": "stale",
+              "ttl_hours": 168,
+              "holdings_count": 39
+            }
+          },
+          "fetch_mode": "cache_only"
+        }
+      },
+      "holdings_count": 357,
+      "etf_freshness": {
+        "ICLN": {
+          "symbol": "ICLN",
+          "source": "alpha_vantage_etf_profile",
+          "data_status": "stale_cache",
+          "cached_at": "2026-11-24T06:01:01.838066",
+          "age_hours": 187.71,
+          "age_days": 7.82,
+          "freshness": "stale",
+          "ttl_hours": 168,
+          "holdings_count": 136
+        },
+        "PBW": {
+          "symbol": "PBW",
+          "source": "alpha_vantage_etf_profile",
+          "data_status": "stale_cache",
+          "cached_at": "2026-11-24T06:01:14.844457",
+          "age_hours": 187.71,
+          "age_days": 7.82,
+          "freshness": "stale",
+          "ttl_hours": 168,
+          "holdings_count": 76
+        },
+        "TAN": {
+          "symbol": "TAN",
+          "source": "alpha_vantage_etf_profile",
+          "data_status": "stale_cache",
+          "cached_at": "2026-11-24T06:01:28.258222",
+          "age_hours": 187.71,
+          "age_days": 7.82,
+          "freshness": "stale",
+          "ttl_hours": 168,
+          "holdings_count": 45
+        },
+        "QCLN": {
+          "symbol": "QCLN",
+          "source": "alpha_vantage_etf_profile",
+          "data_status": "stale_cache",
+          "cached_at": "2026-11-24T06:01:41.575877",
+          "age_hours": 187.7,
+          "age_days": 7.82,
+          "freshness": "stale",
+          "ttl_hours": 168,
+          "holdings_count": 61
+        },
+        "CNRG": {
+          "symbol": "CNRG",
+          "source": "alpha_vantage_etf_profile",
+          "data_status": "stale_cache",
+          "cached_at": "2026-11-24T06:01:54.933111",
+          "age_hours": 187.7,
+          "age_days": 7.82,
+          "freshness": "stale",
+          "ttl_hours": 168,
+          "holdings_count": 39
+        }
+      },
+      "sector_freshness": {
+        "data_status": "stale_cache",
+        "freshness": "stale",
+        "coverage_ratio": "5/5",
+        "avg_age_hours": 187.71,
+        "stale_etfs": 5,
+        "live_etfs": 0,
+        "cache_miss_etfs": 0
+      }
+    },
+    "Healthcare & Biotech": {
+      "funds": [
+        "VHT",
+        "XBI",
+        "XLV",
+        "IBB",
+        "IXJ"
+      ],
+      "top_leader": {
+        "symbol": "LLY",
+        "name": "Eli Lilly and Company",
+        "times_held": 3,
+        "total_weight": 41.38,
+        "avg_weight": 13.793333333333335,
+        "prevalence": 60.0
+      },
+      "leaders": [
+        {
+          "symbol": "LLY",
+          "name": "Eli Lilly and Company",
+          "times_held": 3,
+          "total_weight": 41.38,
+          "avg_weight": 13.793333333333335,
+          "prevalence": 60.0
+        },
+        {
+          "symbol": "JNJ",
+          "name": "Johnson & Johnson",
+          "times_held": 3,
+          "total_weight": 25.650000000000002,
+          "avg_weight": 8.55,
+          "prevalence": 60.0
+        },
+        {
+          "symbol": "ABBV",
+          "name": "AbbVie Inc",
+          "times_held": 4,
+          "total_weight": 21.27,
+          "avg_weight": 5.3175,
+          "prevalence": 80.0
+        },
+        {
+          "symbol": "MRK",
+          "name": "Merck & Co Inc",
+          "times_held": 3,
+          "total_weight": 14.25,
+          "avg_weight": 4.75,
+          "prevalence": 60.0
+        },
+        {
+          "symbol": "UNH",
+          "name": "UnitedHealth Group Inc",
+          "times_held": 3,
+          "total_weight": 13.790000000000001,
+          "avg_weight": 4.596666666666667,
+          "prevalence": 60.0
+        },
+        {
+          "symbol": "AMGN",
+          "name": "Amgen Inc",
+          "times_held": 5,
+          "total_weight": 20.06,
+          "avg_weight": 4.012,
+          "prevalence": 100.0
+        },
+        {
+          "symbol": "GILD",
+          "name": "Gilead Sciences Inc",
+          "times_held": 5,
+          "total_weight": 19.27,
+          "avg_weight": 3.854,
+          "prevalence": 100.0
+        },
+        {
+          "symbol": "TMO",
+          "name": "Thermo Fisher Scientific Inc",
+          "times_held": 3,
+          "total_weight": 10.14,
+          "avg_weight": 3.3800000000000003,
+          "prevalence": 60.0
+        },
+        {
+          "symbol": "MRNA",
+          "name": "MRNA",
+          "times_held": 3,
+          "total_weight": 8.99,
+          "avg_weight": 2.9966666666666666,
+          "prevalence": 60.0
+        },
+        {
+          "symbol": "VRTX",
+          "name": "Vertex Pharmaceuticals Inc",
+          "times_held": 5,
+          "total_weight": 14.89,
+          "avg_weight": 2.978,
+          "prevalence": 100.0
+        }
+      ],
+      "decision": {
+        "sector": "Healthcare & Biotech",
+        "action": "hold",
+        "action_reason": "Current active leader remains in force.",
+        "target_symbol": "LLY",
+        "target_name": "Eli Lilly and Company",
+        "target_kind": "stock",
+        "review_status": "active",
+        "candidate_symbol": "LLY",
+        "candidate_name": "Eli Lilly and Company",
+        "candidate_score": 13.7933,
+        "candidate_prevalence": 60.0,
+        "candidate_avg_weight": 13.7933,
+        "previous_symbol": "LLY",
+        "previous_name": "Eli Lilly and Company",
+        "previous_kind": "stock",
+        "pending_symbol": null,
+        "pending_name": null,
+        "pending_confirmations": 0,
+        "confirmation_required": 2,
+        "significant_change": false,
+        "rebalance_due": true,
+        "data_status": "stale_cache",
+        "sector_freshness": {
+          "data_status": "stale_cache",
+          "freshness": "stale",
+          "coverage_ratio": "5/5",
+          "avg_age_hours": 187.7,
+          "stale_etfs": 5,
+          "live_etfs": 0,
+          "cache_miss_etfs": 0
+        },
+        "evidence": {
+          "leaders_considered": [
+            {
+              "symbol": "LLY",
+              "name": "Eli Lilly and Company",
+              "times_held": 3,
+              "total_weight": 41.38,
+              "avg_weight": 13.793333333333335,
+              "prevalence": 60.0
+            },
+            {
+              "symbol": "JNJ",
+              "name": "Johnson & Johnson",
+              "times_held": 3,
+              "total_weight": 25.650000000000002,
+              "avg_weight": 8.55,
+              "prevalence": 60.0
+            },
+            {
+              "symbol": "ABBV",
+              "name": "AbbVie Inc",
+              "times_held": 4,
+              "total_weight": 21.27,
+              "avg_weight": 5.3175,
+              "prevalence": 80.0
+            },
+            {
+              "symbol": "MRK",
+              "name": "Merck & Co Inc",
+              "times_held": 3,
+              "total_weight": 14.25,
+              "avg_weight": 4.75,
+              "prevalence": 60.0
+            },
+            {
+              "symbol": "UNH",
+              "name": "UnitedHealth Group Inc",
+              "times_held": 3,
+              "total_weight": 13.790000000000001,
+              "avg_weight": 4.596666666666667,
+              "prevalence": 60.0
+            }
+          ],
+          "selected_mode": "keep_active",
+          "etf_freshness": {
+            "VHT": {
+              "symbol": "VHT",
+              "source": "alpha_vantage_etf_profile",
+              "data_status": "stale_cache",
+              "cached_at": "2026-11-24T06:01:59.380994",
+              "age_hours": 187.71,
+              "age_days": 7.82,
+              "freshness": "stale",
+              "ttl_hours": 168,
+              "holdings_count": 418
+            },
+            "XBI": {
+              "symbol": "XBI",
+              "source": "alpha_vantage_etf_profile",
+              "data_status": "stale_cache",
+              "cached_at": "2026-11-24T06:02:12.654147",
+              "age_hours": 187.71,
+              "age_days": 7.82,
+              "freshness": "stale",
+              "ttl_hours": 168,
+              "holdings_count": 166
+            },
+            "XLV": {
+              "symbol": "XLV",
+              "source": "alpha_vantage_etf_profile",
+              "data_status": "stale_cache",
+              "cached_at": "2026-11-24T06:02:26.037019",
+              "age_hours": 187.7,
+              "age_days": 7.82,
+              "freshness": "stale",
+              "ttl_hours": 168,
+              "holdings_count": 64
+            },
+            "IBB": {
+              "symbol": "IBB",
+              "source": "alpha_vantage_etf_profile",
+              "data_status": "stale_cache",
+              "cached_at": "2026-11-24T06:02:39.099522",
+              "age_hours": 187.7,
+              "age_days": 7.82,
+              "freshness": "stale",
+              "ttl_hours": 168,
+              "holdings_count": 247
+            },
+            "IXJ": {
+              "symbol": "IXJ",
+              "source": "alpha_vantage_etf_profile",
+              "data_status": "stale_cache",
+              "cached_at": "2026-11-24T06:02:52.497469",
+              "age_hours": 187.7,
+              "age_days": 7.82,
+              "freshness": "stale",
+              "ttl_hours": 168,
+              "holdings_count": 123
+            }
+          },
+          "fetch_mode": "cache_only"
+        }
+      },
+      "holdings_count": 1018,
+      "etf_freshness": {
+        "VHT": {
+          "symbol": "VHT",
+          "source": "alpha_vantage_etf_profile",
+          "data_status": "stale_cache",
+          "cached_at": "2026-11-24T06:01:59.380994",
+          "age_hours": 187.71,
+          "age_days": 7.82,
+          "freshness": "stale",
+          "ttl_hours": 168,
+          "holdings_count": 418
+        },
+        "XBI": {
+          "symbol": "XBI",
+          "source": "alpha_vantage_etf_profile",
+          "data_status": "stale_cache",
+          "cached_at": "2026-11-24T06:02:12.654147",
+          "age_hours": 187.71,
+          "age_days": 7.82,
+          "freshness": "stale",
+          "ttl_hours": 168,
+          "holdings_count": 166
+        },
+        "XLV": {
+          "symbol": "XLV",
+          "source": "alpha_vantage_etf_profile",
+          "data_status": "stale_cache",
+          "cached_at": "2026-11-24T06:02:26.037019",
+          "age_hours": 187.7,
+          "age_days": 7.82,
+          "freshness": "stale",
+          "ttl_hours": 168,
+          "holdings_count": 64
+        },
+        "IBB": {
+          "symbol": "IBB",
+          "source": "alpha_vantage_etf_profile",
+          "data_status": "stale_cache",
+          "cached_at": "2026-11-24T06:02:39.099522",
+          "age_hours": 187.7,
+          "age_days": 7.82,
+          "freshness": "stale",
+          "ttl_hours": 168,
+          "holdings_count": 247
+        },
+        "IXJ": {
+          "symbol": "IXJ",
+          "source": "alpha_vantage_etf_profile",
+          "data_status": "stale_cache",
+          "cached_at": "2026-11-24T06:02:52.497469",
+          "age_hours": 187.7,
+          "age_days": 7.82,
+          "freshness": "stale",
+          "ttl_hours": 168,
+          "holdings_count": 123
+        }
+      },
+      "sector_freshness": {
+        "data_status": "stale_cache",
+        "freshness": "stale",
+        "coverage_ratio": "5/5",
+        "avg_age_hours": 187.7,
+        "stale_etfs": 5,
+        "live_etfs": 0,
+        "cache_miss_etfs": 0
+      }
+    }
+  },
+  "report_paths": {}
+}
