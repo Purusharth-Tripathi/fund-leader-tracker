@@ -1,37 +1,52 @@
 {
   "symbol": "XLRE",
-  "cached_at": "2026-11-23T06:04:16.174874",
+  "cached_at": "2026-12-03T06:04:15.100074",
   "source": "alpha_vantage_etf_profile",
   "holdings": [
     {
       "symbol": "WELL",
       "name": "Welltower Inc",
-      "weight": 11.51
+      "weight": 11.709999999999999
     },
     {
       "symbol": "PLD",
       "name": "Prologis Inc",
-      "weight": 8.12
+      "weight": 7.969999999999999
     },
     {
       "symbol": "EQIX",
       "name": "EQIX",
-      "weight": 6.63
+      "weight": 6.370000000000001
     },
     {
       "symbol": "AMT",
       "name": "American Tower Corporation",
-      "weight": 5.779999999999999
+      "weight": 5.680000000000001
     },
     {
       "symbol": "PSA",
       "name": "Public Storage",
-      "weight": 5.04
+      "weight": 5.1
     },
     {
       "symbol": "SPG",
       "name": "SPG",
-      "weight": 4.84
+      "weight": 5.08
+    },
+    {
+      "symbol": "VMRK",
+      "name": "VMRK",
+      "weight": 4.47
+    },
+    {
+      "symbol": "O",
+      "name": "Realty Income Corporation",
+      "weight": 4.45
+    },
+    {
+      "symbol": "CBRE",
+      "name": "CBRE",
+      "weight": 4.34
     },
     {
       "symbol": "VTR",
@@ -39,89 +54,74 @@
       "weight": 4.34
     },
     {
-      "symbol": "CBRE",
-      "name": "CBRE",
-      "weight": 4.2700000000000005
-    },
-    {
-      "symbol": "O",
-      "name": "Realty Income Corporation",
-      "weight": 4.26
+      "symbol": "CCI",
+      "name": "CCI",
+      "weight": 3.93
     },
     {
       "symbol": "DLR",
       "name": "Digital Realty Trust Inc",
-      "weight": 4.25
-    },
-    {
-      "symbol": "VMRK",
-      "name": "VMRK",
-      "weight": 4.25
-    },
-    {
-      "symbol": "CCI",
-      "name": "CCI",
-      "weight": 4.08
-    },
-    {
-      "symbol": "IRM",
-      "name": "IRM",
-      "weight": 3.84
+      "weight": 3.91
     },
     {
       "symbol": "EXR",
       "name": "EXR",
-      "weight": 3.65
+      "weight": 3.7600000000000002
+    },
+    {
+      "symbol": "IRM",
+      "name": "IRM",
+      "weight": 3.42
     },
     {
       "symbol": "VICI",
       "name": "VICI",
-      "weight": 2.98
+      "weight": 3.05
     },
     {
       "symbol": "SBAC",
       "name": "SBAC",
-      "weight": 2.17
-    },
-    {
-      "symbol": "HST",
-      "name": "HST",
-      "weight": 1.95
+      "weight": 2.04
     },
     {
       "symbol": "ESS",
       "name": "ESS",
-      "weight": 1.8800000000000001
+      "weight": 1.9800000000000002
     },
     {
       "symbol": "KIM",
       "name": "KIM",
-      "weight": 1.8599999999999999
+      "weight": 1.9300000000000002
     },
     {
-      "symbol": "WY",
-      "name": "WY",
-      "weight": 1.6400000000000001
+      "symbol": "HST",
+      "name": "HST",
+      "weight": 1.8800000000000001
     },
     {
       "symbol": "INVH",
       "name": "INVH",
+      "weight": 1.6500000000000001
+    },
+    {
+      "symbol": "WY",
+      "name": "WY",
+      "weight": 1.63
+    },
+    {
+      "symbol": "DOC",
+      "name": "DOC",
       "weight": 1.58
+    },
+    {
+      "symbol": "CSGP",
+      "name": "CSGP",
+      "weight": 1.52
     },
     {
       "symbol": "MAA",
       "name": "MAA",
       "weight": 1.51
-    },
-    {
-      "symbol": "DOC",
-      "name": "DOC",
-      "weight": 1.49
-    },
-    {
-      "symbol": "CSGP",
-      "name": "CSGP",
-      "weight": 1.4000000000000001
     },
     {
       "symbol": "REG",
@@ -131,37 +131,37 @@
     {
       "symbol": "UDR",
       "name": "UDR",
-      "weight": 1.16
-    },
-    {
-      "symbol": "CPT",
-      "name": "CPT",
-      "weight": 1.1199999999999999
+      "weight": 1.18
     },
     {
       "symbol": "BXP",
       "name": "BXP",
-      "weight": 1.11
+      "weight": 1.13
+    },
+    {
+      "symbol": "CPT",
+      "name": "CPT",
+      "weight": 1.0999999999999999
     },
     {
       "symbol": "FRT",
       "name": "FRT",
-      "weight": 0.9900000000000001
+      "weight": 1.01
     },
     {
       "symbol": "ARE",
       "name": "ARE",
-      "weight": 0.73
-    },
-    {
-      "symbol": "n/a",
-      "name": "n/a",
-      "weight": 0.1
+      "weight": 0.75
     },
     {
       "symbol": "n/a",
       "name": "n/a",
       "weight": 0.08
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": 0.06
     },
     {
       "symbol": "n/a",
