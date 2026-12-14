@@ -1,157 +1,137 @@
 {
   "symbol": "DFEN",
-  "cached_at": "2026-12-02T01:49:32.381185",
+  "cached_at": "2026-12-14T06:54:34.416147",
   "source": "alpha_vantage_etf_profile",
   "holdings": [
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 66.55
+      "weight": 70.84
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 5.89
+      "weight": 9.91
     },
     {
       "symbol": "GE",
       "name": "General Electric Company",
-      "weight": 4.93
+      "weight": 4.279999999999999
     },
     {
       "symbol": "RTX",
       "name": "Raytheon Technologies Corporation",
-      "weight": 3.7900000000000005
-    },
-    {
-      "symbol": "n/a",
-      "name": "n/a",
-      "weight": 3.32
+      "weight": 3.3000000000000003
     },
     {
       "symbol": "BA",
       "name": "Boeing Company",
-      "weight": 1.82
-    },
-    {
-      "symbol": "HWM",
-      "name": "HWM",
-      "weight": 1.09
-    },
-    {
-      "symbol": "TDG",
-      "name": "TDG",
-      "weight": 1.09
+      "weight": 1.32
     },
     {
       "symbol": "LMT",
       "name": "Lockheed Martin Corporation",
-      "weight": 1.0699999999999998
-    },
-    {
-      "symbol": "GD",
-      "name": "General Dynamics Corporation",
-      "weight": 1.05
+      "weight": 1.02
     },
     {
       "symbol": "NOC",
       "name": "Northrop Grumman Corporation",
-      "weight": 1.04
+      "weight": 0.96
+    },
+    {
+      "symbol": "TDG",
+      "name": "TDG",
+      "weight": 0.95
+    },
+    {
+      "symbol": "GD",
+      "name": "General Dynamics Corporation",
+      "weight": 0.9299999999999999
+    },
+    {
+      "symbol": "HWM",
+      "name": "HWM",
+      "weight": 0.8699999999999999
     },
     {
       "symbol": "HONA",
       "name": "HONA",
-      "weight": 0.89
+      "weight": 0.79
     },
     {
       "symbol": "LHX",
       "name": "LHX",
-      "weight": 0.8099999999999999
+      "weight": 0.73
     },
     {
       "symbol": "RKLB",
       "name": "RKLB",
-      "weight": 0.7100000000000001
-    },
-    {
-      "symbol": "AXON",
-      "name": "AXON",
-      "weight": 0.63
+      "weight": 0.47000000000000003
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.5499999999999999
+      "weight": 0.44
+    },
+    {
+      "symbol": "AXON",
+      "name": "AXON",
+      "weight": 0.42
     },
     {
       "symbol": "ATI",
       "name": "ATI",
-      "weight": 0.48
-    },
-    {
-      "symbol": "CW",
-      "name": "CW",
-      "weight": 0.37
+      "weight": 0.38999999999999996
     },
     {
       "symbol": "WWD",
       "name": "WWD",
-      "weight": 0.36
-    },
-    {
-      "symbol": "CRS",
-      "name": "CRS",
-      "weight": 0.35000000000000003
+      "weight": 0.32
     },
     {
       "symbol": "HEI-A",
       "name": "HEI-A",
-      "weight": 0.32
+      "weight": 0.27999999999999997
     },
     {
       "symbol": "FTAI",
       "name": "FTAI",
-      "weight": 0.31
+      "weight": 0.26
     },
     {
-      "symbol": "TXT",
-      "name": "TXT",
-      "weight": 0.24
+      "symbol": "CW",
+      "name": "CW",
+      "weight": 0.26
+    },
+    {
+      "symbol": "CRS",
+      "name": "CRS",
+      "weight": 0.21
     },
     {
       "symbol": "HEI",
       "name": "HEI",
-      "weight": 0.22999999999999998
+      "weight": 0.21
     },
     {
-      "symbol": "BWXT",
-      "name": "BWXT",
-      "weight": 0.22999999999999998
+      "symbol": "TXT",
+      "name": "TXT",
+      "weight": 0.21
     },
     {
       "symbol": "HII",
       "name": "Huntington Ingalls Industries Inc",
-      "weight": 0.2
+      "weight": 0.18
+    },
+    {
+      "symbol": "BWXT",
+      "name": "BWXT",
+      "weight": 0.16999999999999998
     },
     {
       "symbol": "MOG-A",
       "name": "MOG-A",
-      "weight": 0.2
-    },
-    {
-      "symbol": "KTOS",
-      "name": "KTOS",
-      "weight": 0.15
-    },
-    {
-      "symbol": "HXL",
-      "name": "HXL",
-      "weight": 0.12
-    },
-    {
-      "symbol": "AVAV",
-      "name": "AVAV",
-      "weight": 0.1
+      "weight": 0.13999999999999999
     },
     {
       "symbol": "SARO",
@@ -159,8 +139,13 @@
       "weight": 0.09
     },
     {
-      "symbol": "MRCY",
-      "name": "MRCY",
+      "symbol": "HXL",
+      "name": "HXL",
+      "weight": 0.09
+    },
+    {
+      "symbol": "KTOS",
+      "name": "KTOS",
       "weight": 0.09
     },
     {
@@ -169,48 +154,28 @@
       "weight": 0.08
     },
     {
-      "symbol": "n/a",
-      "name": "n/a",
-      "weight": 0.08
-    },
-    {
       "symbol": "AIR",
       "name": "AIR",
       "weight": 0.06999999999999999
     },
     {
-      "symbol": "KRMN",
-      "name": "KRMN",
+      "symbol": "MRCY",
+      "name": "MRCY",
       "weight": 0.06999999999999999
     },
     {
-      "symbol": "ACHR",
-      "name": "ACHR",
+      "symbol": "KRMN",
+      "name": "KRMN",
       "weight": 0.06
     },
     {
-      "symbol": "RDW",
-      "name": "RDW",
-      "weight": 0.05
+      "symbol": "AVAV",
+      "name": "AVAV",
+      "weight": 0.06
     },
     {
       "symbol": "DRS",
       "name": "DRS",
-      "weight": 0.05
-    },
-    {
-      "symbol": "BETA",
-      "name": "BETA",
-      "weight": 0.05
-    },
-    {
-      "symbol": "ATRO",
-      "name": "ATRO",
-      "weight": 0.05
-    },
-    {
-      "symbol": "VVX",
-      "name": "VVX",
       "weight": 0.04
     },
     {
@@ -219,34 +184,69 @@
       "weight": 0.04
     },
     {
-      "symbol": "LUNR",
-      "name": "LUNR",
-      "weight": 0.04
-    },
-    {
-      "symbol": "FLY",
-      "name": "FLY",
-      "weight": 0.04
-    },
-    {
-      "symbol": "DCO",
-      "name": "DCO",
-      "weight": 0.04
-    },
-    {
       "symbol": "LOAR",
       "name": "LOAR",
       "weight": 0.04
     },
     {
-      "symbol": "VOYG",
-      "name": "VOYG",
+      "symbol": "ATRO",
+      "name": "ATRO",
       "weight": 0.03
     },
     {
-      "symbol": "RCAT",
-      "name": "RCAT",
+      "symbol": "ACHR",
+      "name": "ACHR",
+      "weight": 0.03
+    },
+    {
+      "symbol": "DCO",
+      "name": "DCO",
+      "weight": 0.03
+    },
+    {
+      "symbol": "BETA",
+      "name": "BETA",
+      "weight": 0.03
+    },
+    {
+      "symbol": "RDW",
+      "name": "RDW",
+      "weight": 0.03
+    },
+    {
+      "symbol": "FLY",
+      "name": "FLY",
+      "weight": 0.03
+    },
+    {
+      "symbol": "VVX",
+      "name": "VVX",
+      "weight": 0.03
+    },
+    {
+      "symbol": "LUNR",
+      "name": "LUNR",
+      "weight": 0.03
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
       "weight": 0.02
+    },
+    {
+      "symbol": "VOYG",
+      "name": "VOYG",
+      "weight": 0.02
+    },
+    {
+      "symbol": "NPK",
+      "name": "NPK",
+      "weight": 0.01
+    },
+    {
+      "symbol": "CDRE",
+      "name": "CDRE",
+      "weight": 0.01
     },
     {
       "symbol": "RGR",
@@ -259,26 +259,16 @@
       "weight": 0.01
     },
     {
-      "symbol": "CDRE",
-      "name": "CDRE",
-      "weight": 0.01
-    },
-    {
-      "symbol": "NPK",
-      "name": "NPK",
-      "weight": 0.01
-    },
-    {
-      "symbol": "SPCE",
-      "name": "SPCE",
-      "weight": 0.01
-    },
-    {
       "symbol": "YSS",
       "name": "YSS",
       "weight": 0.01
     },
     {
+      "symbol": "RCAT",
+      "name": "RCAT",
+      "weight": 0.01
+    },
+    {
       "symbol": "n/a",
       "name": "n/a",
       "weight": 0.0
@@ -287,6 +277,16 @@
       "symbol": "n/a",
       "name": "n/a",
       "weight": 0.0
+    },
+    {
+      "symbol": "SPCE",
+      "name": "SPCE",
+      "weight": 0.0
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": -0.43
     }
   ]
 }

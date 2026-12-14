@@ -1,66 +1,61 @@
 {
   "symbol": "XLV",
-  "cached_at": "2026-12-02T01:53:36.661362",
+  "cached_at": "2026-12-14T07:04:30.704052",
   "source": "alpha_vantage_etf_profile",
   "holdings": [
     {
       "symbol": "LLY",
       "name": "Eli Lilly and Company",
-      "weight": 16.72
+      "weight": 16.85
     },
     {
       "symbol": "JNJ",
       "name": "Johnson & Johnson",
-      "weight": 9.91
+      "weight": 9.53
     },
     {
       "symbol": "ABBV",
       "name": "AbbVie Inc",
-      "weight": 7.8100000000000005
+      "weight": 7.960000000000001
     },
     {
       "symbol": "MRK",
       "name": "Merck & Co Inc",
-      "weight": 5.2
+      "weight": 5.29
     },
     {
       "symbol": "UNH",
       "name": "UnitedHealth Group Inc",
-      "weight": 4.66
-    },
-    {
-      "symbol": "TMO",
-      "name": "Thermo Fisher Scientific Inc",
-      "weight": 3.81
+      "weight": 4.77
     },
     {
       "symbol": "AMGN",
       "name": "Amgen Inc",
-      "weight": 3.81
+      "weight": 3.92
+    },
+    {
+      "symbol": "TMO",
+      "name": "Thermo Fisher Scientific Inc",
+      "weight": 3.83
     },
     {
       "symbol": "GILD",
       "name": "Gilead Sciences Inc",
-      "weight": 3.29
+      "weight": 3.2300000000000004
     },
     {
       "symbol": "ABT",
       "name": "Abbott Laboratories",
-      "weight": 2.81
+      "weight": 2.74
     },
     {
       "symbol": "PFE",
       "name": "Pfizer Inc",
-      "weight": 2.44
+      "weight": 2.46
     },
     {
       "symbol": "ISRG",
       "name": "Intuitive Surgical Inc",
-      "weight": 2.27
-    },
-    {
-      "symbol": "VRTX",
-      "name": "Vertex Pharmaceuticals Inc",
       "weight": 2.15
     },
     {
@@ -69,49 +64,54 @@
       "weight": 2.1399999999999997
     },
     {
+      "symbol": "VRTX",
+      "name": "Vertex Pharmaceuticals Inc",
+      "weight": 2.04
+    },
+    {
       "symbol": "MCK",
       "name": "MCK",
-      "weight": 1.8900000000000001
+      "weight": 1.94
     },
     {
       "symbol": "BMY",
       "name": "Bristol-Myers Squibb Company",
-      "weight": 1.8900000000000001
+      "weight": 1.92
     },
     {
       "symbol": "MDT",
       "name": "MDT",
-      "weight": 1.77
-    },
-    {
-      "symbol": "SYK",
-      "name": "Stryker Corporation",
-      "weight": 1.7399999999999998
+      "weight": 1.69
     },
     {
       "symbol": "CVS",
       "name": "CVS Health Corporation",
-      "weight": 1.5599999999999998
+      "weight": 1.6099999999999999
+    },
+    {
+      "symbol": "SYK",
+      "name": "Stryker Corporation",
+      "weight": 1.58
     },
     {
       "symbol": "REGN",
       "name": "Regeneron Pharmaceuticals Inc",
-      "weight": 1.44
-    },
-    {
-      "symbol": "ELV",
-      "name": "ELV",
-      "weight": 1.27
+      "weight": 1.5599999999999998
     },
     {
       "symbol": "MRNA",
       "name": "MRNA",
-      "weight": 1.23
+      "weight": 1.3599999999999999
+    },
+    {
+      "symbol": "ELV",
+      "name": "ELV",
+      "weight": 1.26
     },
     {
       "symbol": "HCA",
       "name": "HCA",
-      "weight": 1.09
+      "weight": 1.08
     },
     {
       "symbol": "CI",
@@ -121,106 +121,106 @@
     {
       "symbol": "COR",
       "name": "COR",
-      "weight": 1.01
+      "weight": 1.05
     },
     {
       "symbol": "CAH",
       "name": "CAH",
-      "weight": 0.9900000000000001
+      "weight": 0.96
     },
     {
       "symbol": "BSX",
       "name": "BSX",
-      "weight": 0.98
+      "weight": 0.95
     },
     {
       "symbol": "EW",
       "name": "EW",
-      "weight": 0.9199999999999999
-    },
-    {
-      "symbol": "BDX",
-      "name": "Becton Dickinson and Company",
-      "weight": 0.8999999999999999
+      "weight": 0.9299999999999999
     },
     {
       "symbol": "IDXX",
       "name": "IDXX",
-      "weight": 0.84
+      "weight": 0.86
     },
     {
-      "symbol": "A",
-      "name": "A",
-      "weight": 0.76
+      "symbol": "BDX",
+      "name": "Becton Dickinson and Company",
+      "weight": 0.86
     },
     {
       "symbol": "HUM",
       "name": "HUM",
-      "weight": 0.73
+      "weight": 0.7799999999999999
+    },
+    {
+      "symbol": "A",
+      "name": "A",
+      "weight": 0.77
     },
     {
       "symbol": "WAT",
       "name": "WAT",
-      "weight": 0.67
-    },
-    {
-      "symbol": "IQV",
-      "name": "IQV",
-      "weight": 0.62
-    },
-    {
-      "symbol": "VEEV",
-      "name": "VEEV",
-      "weight": 0.61
+      "weight": 0.69
     },
     {
       "symbol": "BIIB",
       "name": "BIIB",
-      "weight": 0.58
+      "weight": 0.6799999999999999
+    },
+    {
+      "symbol": "IQV",
+      "name": "IQV",
+      "weight": 0.65
+    },
+    {
+      "symbol": "VEEV",
+      "name": "VEEV",
+      "weight": 0.62
     },
     {
       "symbol": "GEHC",
       "name": "GEHC",
-      "weight": 0.5700000000000001
-    },
-    {
-      "symbol": "RMD",
-      "name": "RMD",
-      "weight": 0.53
+      "weight": 0.54
     },
     {
       "symbol": "ZTS",
       "name": "Zoetis Inc",
+      "weight": 0.52
+    },
+    {
+      "symbol": "RMD",
+      "name": "RMD",
       "weight": 0.51
     },
     {
       "symbol": "MTD",
       "name": "MTD",
-      "weight": 0.5
-    },
-    {
-      "symbol": "DXCM",
-      "name": "DXCM",
-      "weight": 0.48
+      "weight": 0.51
     },
     {
       "symbol": "CNC",
       "name": "CNC",
-      "weight": 0.48
+      "weight": 0.47000000000000003
     },
     {
       "symbol": "ILMN",
       "name": "ILMN",
-      "weight": 0.44999999999999996
+      "weight": 0.47000000000000003
     },
     {
       "symbol": "LH",
       "name": "LH",
-      "weight": 0.44999999999999996
+      "weight": 0.47000000000000003
     },
     {
       "symbol": "DGX",
       "name": "DGX",
+      "weight": 0.44999999999999996
+    },
+    {
+      "symbol": "DXCM",
+      "name": "DXCM",
       "weight": 0.44
     },
     {
@@ -231,7 +231,7 @@
     {
       "symbol": "STE",
       "name": "STE",
-      "weight": 0.38
+      "weight": 0.37
     },
     {
       "symbol": "VTRS",
@@ -241,12 +241,12 @@
     {
       "symbol": "ZBH",
       "name": "ZBH",
-      "weight": 0.32
+      "weight": 0.31
     },
     {
       "symbol": "INCY",
       "name": "INCY",
-      "weight": 0.31
+      "weight": 0.3
     },
     {
       "symbol": "RVTY",
@@ -261,12 +261,12 @@
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.22
+      "weight": 0.22999999999999998
     },
     {
       "symbol": "BAX",
       "name": "BAX",
-      "weight": 0.21
+      "weight": 0.2
     },
     {
       "symbol": "SOLV",
@@ -274,33 +274,28 @@
       "weight": 0.19
     },
     {
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": 0.18
+    },
+    {
       "symbol": "COO",
       "name": "COO",
       "weight": 0.18
     },
     {
-      "symbol": "TECH",
-      "name": "TECH",
-      "weight": 0.16999999999999998
-    },
-    {
       "symbol": "ALGN",
       "name": "ALGN",
-      "weight": 0.16
+      "weight": 0.15
     },
     {
       "symbol": "UHS",
       "name": "UHS",
-      "weight": 0.15
+      "weight": 0.13999999999999999
     },
     {
       "symbol": "PODD",
       "name": "PODD",
-      "weight": 0.15
-    },
-    {
-      "symbol": "n/a",
-      "name": "n/a",
       "weight": 0.13999999999999999
     },
     {
