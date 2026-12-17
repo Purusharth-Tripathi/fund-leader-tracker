@@ -1,37 +1,37 @@
 {
   "symbol": "IFRA",
-  "cached_at": "2026-12-03T06:02:46.554479",
+  "cached_at": "2026-12-17T06:02:50.022383",
   "source": "alpha_vantage_etf_profile",
   "holdings": [
     {
       "symbol": "NEE",
       "name": "NextEra Energy Inc",
-      "weight": 4.26
+      "weight": 4.130000000000001
     },
     {
       "symbol": "UNP",
       "name": "UNP",
-      "weight": 4.22
-    },
-    {
-      "symbol": "CSX",
-      "name": "CSX",
-      "weight": 3.75
+      "weight": 4.109999999999999
     },
     {
       "symbol": "PWR",
       "name": "PWR",
-      "weight": 3.54
+      "weight": 3.7199999999999998
+    },
+    {
+      "symbol": "CSX",
+      "name": "CSX",
+      "weight": 3.5900000000000003
     },
     {
       "symbol": "SO",
       "name": "Southern Company",
-      "weight": 3.2199999999999998
+      "weight": 3.1300000000000003
     },
     {
       "symbol": "DUK",
       "name": "Duke Energy Corporation",
-      "weight": 3.04
+      "weight": 2.91
     },
     {
       "symbol": "NSC",
@@ -41,62 +41,62 @@
     {
       "symbol": "CAT",
       "name": "Caterpillar Inc",
-      "weight": 2.79
+      "weight": 2.87
     },
     {
       "symbol": "URI",
       "name": "URI",
-      "weight": 2.58
-    },
-    {
-      "symbol": "CRH",
-      "name": "CRH",
-      "weight": 2.5100000000000002
-    },
-    {
-      "symbol": "CEG",
-      "name": "CEG",
-      "weight": 2.4699999999999998
+      "weight": 2.83
     },
     {
       "symbol": "WMB",
       "name": "WMB",
-      "weight": 2.4
+      "weight": 2.5700000000000003
+    },
+    {
+      "symbol": "CRH",
+      "name": "CRH",
+      "weight": 2.48
+    },
+    {
+      "symbol": "CEG",
+      "name": "CEG",
+      "weight": 2.37
     },
     {
       "symbol": "NUE",
       "name": "NUE",
-      "weight": 2.26
+      "weight": 2.35
     },
     {
       "symbol": "AEP",
       "name": "AEP",
-      "weight": 2.06
+      "weight": 2.0
     },
     {
       "symbol": "TRP",
       "name": "TRP",
-      "weight": 1.8499999999999999
+      "weight": 1.9300000000000002
     },
     {
       "symbol": "KMI",
       "name": "KMI",
-      "weight": 1.7999999999999998
+      "weight": 1.8399999999999999
     },
     {
       "symbol": "D",
       "name": "D",
-      "weight": 1.76
+      "weight": 1.7000000000000002
     },
     {
       "symbol": "OKE",
       "name": "OKE",
-      "weight": 1.59
+      "weight": 1.69
     },
     {
       "symbol": "FIX",
       "name": "FIX",
-      "weight": 1.54
+      "weight": 1.58
     },
     {
       "symbol": "SRE",
@@ -104,113 +104,103 @@
       "weight": 1.53
     },
     {
-      "symbol": "XEL",
-      "name": "XEL",
-      "weight": 1.5
-    },
-    {
       "symbol": "VMC",
       "name": "VMC",
-      "weight": 1.49
+      "weight": 1.47
     },
     {
       "symbol": "ETR",
       "name": "ETR",
-      "weight": 1.47
+      "weight": 1.44
+    },
+    {
+      "symbol": "XEL",
+      "name": "XEL",
+      "weight": 1.43
     },
     {
       "symbol": "EXC",
       "name": "EXC",
-      "weight": 1.4200000000000002
-    },
-    {
-      "symbol": "ED",
-      "name": "ED",
-      "weight": 1.31
-    },
-    {
-      "symbol": "MLM",
-      "name": "MLM",
-      "weight": 1.22
+      "weight": 1.34
     },
     {
       "symbol": "VST",
       "name": "VST",
-      "weight": 1.2
+      "weight": 1.31
+    },
+    {
+      "symbol": "ED",
+      "name": "ED",
+      "weight": 1.26
+    },
+    {
+      "symbol": "MLM",
+      "name": "MLM",
+      "weight": 1.25
     },
     {
       "symbol": "STLD",
       "name": "STLD",
-      "weight": 1.16
-    },
-    {
-      "symbol": "WEC",
-      "name": "WEC",
-      "weight": 1.15
+      "weight": 1.18
     },
     {
       "symbol": "EME",
       "name": "EME",
-      "weight": 1.1199999999999999
+      "weight": 1.1400000000000001
     },
     {
-      "symbol": "PEG",
-      "name": "PEG",
+      "symbol": "WEC",
+      "name": "WEC",
       "weight": 1.11
-    },
-    {
-      "symbol": "PCG",
-      "name": "PCG",
-      "weight": 0.9299999999999999
-    },
-    {
-      "symbol": "AEE",
-      "name": "AEE",
-      "weight": 0.9299999999999999
     },
     {
       "symbol": "ATI",
       "name": "ATI",
-      "weight": 0.9199999999999999
+      "weight": 1.11
     },
     {
-      "symbol": "FTS",
-      "name": "FTS",
-      "weight": 0.8999999999999999
+      "symbol": "PEG",
+      "name": "PEG",
+      "weight": 1.08
+    },
+    {
+      "symbol": "PCG",
+      "name": "PCG",
+      "weight": 0.91
     },
     {
       "symbol": "AWK",
       "name": "AWK",
-      "weight": 0.89
+      "weight": 0.8999999999999999
     },
     {
-      "symbol": "ATO",
-      "name": "ATO",
-      "weight": 0.86
+      "symbol": "AEE",
+      "name": "AEE",
+      "weight": 0.88
     },
     {
-      "symbol": "DTE",
-      "name": "DTE",
-      "weight": 0.8500000000000001
-    },
-    {
-      "symbol": "RS",
-      "name": "RS",
-      "weight": 0.8500000000000001
-    },
-    {
-      "symbol": "FE",
-      "name": "FE",
-      "weight": 0.8200000000000001
+      "symbol": "FTS",
+      "name": "FTS",
+      "weight": 0.8699999999999999
     },
     {
       "symbol": "AMRZ",
       "name": "AMRZ",
+      "weight": 0.8500000000000001
+    },
+    {
+      "symbol": "ATO",
+      "name": "ATO",
       "weight": 0.8200000000000001
     },
     {
-      "symbol": "ES",
-      "name": "ES",
+      "symbol": "DTE",
+      "name": "DTE",
+      "weight": 0.8200000000000001
+    },
+    {
+      "symbol": "RS",
+      "name": "RS",
       "weight": 0.8099999999999999
     },
     {
@@ -219,14 +209,19 @@
       "weight": 0.79
     },
     {
-      "symbol": "PPL",
-      "name": "PPL",
-      "weight": 0.79
+      "symbol": "FE",
+      "name": "FE",
+      "weight": 0.77
     },
     {
-      "symbol": "J",
-      "name": "J",
-      "weight": 0.7100000000000001
+      "symbol": "ES",
+      "name": "ES",
+      "weight": 0.77
+    },
+    {
+      "symbol": "PPL",
+      "name": "PPL",
+      "weight": 0.75
     },
     {
       "symbol": "EIX",
@@ -234,24 +229,19 @@
       "weight": 0.7100000000000001
     },
     {
+      "symbol": "J",
+      "name": "J",
+      "weight": 0.69
+    },
+    {
       "symbol": "APG",
       "name": "APG",
-      "weight": 0.7000000000000001
+      "weight": 0.67
     },
     {
       "symbol": "CMS",
       "name": "CMS",
-      "weight": 0.66
-    },
-    {
-      "symbol": "JHX",
-      "name": "JHX",
-      "weight": 0.66
-    },
-    {
-      "symbol": "NI",
-      "name": "NI",
-      "weight": 0.64
+      "weight": 0.63
     },
     {
       "symbol": "CSL",
@@ -259,53 +249,73 @@
       "weight": 0.63
     },
     {
-      "symbol": "EVRG",
-      "name": "EVRG",
-      "weight": 0.59
+      "symbol": "NI",
+      "name": "NI",
+      "weight": 0.61
     },
     {
-      "symbol": "LNT",
-      "name": "LNT",
-      "weight": 0.5599999999999999
-    },
-    {
-      "symbol": "NRG",
-      "name": "NRG",
-      "weight": 0.54
+      "symbol": "JHX",
+      "name": "JHX",
+      "weight": 0.6
     },
     {
       "symbol": "CRS",
       "name": "CRS",
-      "weight": 0.51
+      "weight": 0.59
+    },
+    {
+      "symbol": "NRG",
+      "name": "NRG",
+      "weight": 0.59
+    },
+    {
+      "symbol": "EVRG",
+      "name": "EVRG",
+      "weight": 0.5599999999999999
+    },
+    {
+      "symbol": "LNT",
+      "name": "LNT",
+      "weight": 0.54
     },
     {
       "symbol": "EMA",
       "name": "EMA",
-      "weight": 0.47000000000000003
+      "weight": 0.45999999999999996
     },
     {
       "symbol": "MLI",
       "name": "MLI",
-      "weight": 0.45999999999999996
-    },
-    {
-      "symbol": "ACM",
-      "name": "ACM",
-      "weight": 0.42
-    },
-    {
-      "symbol": "SOLS",
-      "name": "SOLS",
-      "weight": 0.4
+      "weight": 0.44
     },
     {
       "symbol": "MTZ",
       "name": "MTZ",
-      "weight": 0.38999999999999996
+      "weight": 0.44
+    },
+    {
+      "symbol": "SOLS",
+      "name": "SOLS",
+      "weight": 0.44
+    },
+    {
+      "symbol": "ACM",
+      "name": "ACM",
+      "weight": 0.43
+    },
+    {
+      "symbol": "OC",
+      "name": "OC",
+      "weight": 0.42
     },
     {
       "symbol": "STN",
       "name": "STN",
+      "weight": 0.4
+    },
+    {
+      "symbol": "WTRG",
+      "name": "WTRG",
       "weight": 0.38999999999999996
     },
     {
@@ -314,19 +324,14 @@
       "weight": 0.38
     },
     {
-      "symbol": "WTRG",
-      "name": "WTRG",
-      "weight": 0.38
-    },
-    {
-      "symbol": "OC",
-      "name": "OC",
-      "weight": 0.37
+      "symbol": "STRL",
+      "name": "STRL",
+      "weight": 0.35000000000000003
     },
     {
       "symbol": "PNW",
       "name": "PNW",
-      "weight": 0.37
+      "weight": 0.35000000000000003
     },
     {
       "symbol": "DTM",
@@ -336,11 +341,6 @@
     {
       "symbol": "OSK",
       "name": "OSK",
-      "weight": 0.33999999999999997
-    },
-    {
-      "symbol": "HZN",
-      "name": "HZN",
       "weight": 0.33
     },
     {
@@ -349,9 +349,9 @@
       "weight": 0.33
     },
     {
-      "symbol": "SSD",
-      "name": "SSD",
-      "weight": 0.32
+      "symbol": "VMI",
+      "name": "VMI",
+      "weight": 0.31
     },
     {
       "symbol": "OGE",
@@ -359,19 +359,14 @@
       "weight": 0.31
     },
     {
-      "symbol": "VMI",
-      "name": "VMI",
+      "symbol": "HZN",
+      "name": "HZN",
       "weight": 0.31
     },
     {
-      "symbol": "STRL",
-      "name": "STRL",
+      "symbol": "SSD",
+      "name": "SSD",
       "weight": 0.31
-    },
-    {
-      "symbol": "AWI",
-      "name": "AWI",
-      "weight": 0.3
     },
     {
       "symbol": "POOL",
@@ -379,29 +374,34 @@
       "weight": 0.3
     },
     {
-      "symbol": "EMN",
-      "name": "EMN",
-      "weight": 0.27999999999999997
+      "symbol": "AWI",
+      "name": "AWI",
+      "weight": 0.3
     },
     {
       "symbol": "IESC",
       "name": "IESC",
-      "weight": 0.26
+      "weight": 0.29
     },
     {
       "symbol": "TEX",
       "name": "TEX",
+      "weight": 0.27
+    },
+    {
+      "symbol": "EMN",
+      "name": "EMN",
+      "weight": 0.27
+    },
+    {
+      "symbol": "FLR",
+      "name": "FLR",
       "weight": 0.26
     },
     {
       "symbol": "CMC",
       "name": "CMC",
-      "weight": 0.25
-    },
-    {
-      "symbol": "BLDR",
-      "name": "BLDR",
-      "weight": 0.25
+      "weight": 0.26
     },
     {
       "symbol": "CLF",
@@ -411,12 +411,17 @@
     {
       "symbol": "IDA",
       "name": "IDA",
-      "weight": 0.25
+      "weight": 0.22999999999999998
     },
     {
-      "symbol": "FLR",
-      "name": "FLR",
-      "weight": 0.24
+      "symbol": "BLDR",
+      "name": "BLDR",
+      "weight": 0.22999999999999998
+    },
+    {
+      "symbol": "GVA",
+      "name": "GVA",
+      "weight": 0.22
     },
     {
       "symbol": "EXP",
@@ -426,11 +431,6 @@
     {
       "symbol": "LPX",
       "name": "LPX",
-      "weight": 0.21
-    },
-    {
-      "symbol": "GVA",
-      "name": "GVA",
       "weight": 0.21
     },
     {
@@ -449,39 +449,49 @@
       "weight": 0.19
     },
     {
-      "symbol": "SWX",
-      "name": "SWX",
-      "weight": 0.19
-    },
-    {
-      "symbol": "VG",
-      "name": "VG",
+      "symbol": "TPC",
+      "name": "TPC",
       "weight": 0.18
     },
     {
-      "symbol": "TPC",
-      "name": "TPC",
-      "weight": 0.16999999999999998
+      "symbol": "SWX",
+      "name": "SWX",
+      "weight": 0.18
     },
     {
-      "symbol": "NJR",
-      "name": "NJR",
+      "symbol": "MYRG",
+      "name": "MYRG",
       "weight": 0.16999999999999998
     },
     {
       "symbol": "ECG",
       "name": "ECG",
+      "weight": 0.16999999999999998
+    },
+    {
+      "symbol": "VG",
+      "name": "VG",
+      "weight": 0.16999999999999998
+    },
+    {
+      "symbol": "AGX",
+      "name": "AGX",
+      "weight": 0.16999999999999998
+    },
+    {
+      "symbol": "NJR",
+      "name": "NJR",
+      "weight": 0.16
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
       "weight": 0.16
     },
     {
       "symbol": "POR",
       "name": "POR",
-      "weight": 0.16
-    },
-    {
-      "symbol": "MYRG",
-      "name": "MYRG",
-      "weight": 0.16
+      "weight": 0.15
     },
     {
       "symbol": "OGS",
@@ -489,19 +499,24 @@
       "weight": 0.15
     },
     {
-      "symbol": "AGX",
-      "name": "AGX",
-      "weight": 0.15
+      "symbol": "ROAD",
+      "name": "ROAD",
+      "weight": 0.13999999999999999
     },
     {
       "symbol": "SR",
       "name": "SR",
-      "weight": 0.15
+      "weight": 0.13999999999999999
+    },
+    {
+      "symbol": "PRIM",
+      "name": "PRIM",
+      "weight": 0.13999999999999999
     },
     {
       "symbol": "WFG",
       "name": "WFG",
-      "weight": 0.13999999999999999
+      "weight": 0.13
     },
     {
       "symbol": "AQN",
@@ -509,44 +524,19 @@
       "weight": 0.13
     },
     {
-      "symbol": "ROAD",
-      "name": "ROAD",
-      "weight": 0.13
-    },
-    {
-      "symbol": "n/a",
-      "name": "n/a",
-      "weight": 0.13
-    },
-    {
-      "symbol": "MDU",
-      "name": "MDU",
-      "weight": 0.12
-    },
-    {
       "symbol": "HWKN",
       "name": "HWKN",
       "weight": 0.12
     },
     {
-      "symbol": "PRIM",
-      "name": "PRIM",
+      "symbol": "KNF",
+      "name": "KNF",
       "weight": 0.12
     },
     {
-      "symbol": "KNF",
-      "name": "KNF",
+      "symbol": "MDU",
+      "name": "MDU",
       "weight": 0.11
-    },
-    {
-      "symbol": "KNTK",
-      "name": "KNTK",
-      "weight": 0.1
-    },
-    {
-      "symbol": "AVA",
-      "name": "AVA",
-      "weight": 0.1
     },
     {
       "symbol": "CPK",
@@ -559,19 +549,9 @@
       "weight": 0.1
     },
     {
-      "symbol": "TRN",
-      "name": "TRN",
-      "weight": 0.09
-    },
-    {
-      "symbol": "CWT",
-      "name": "CWT",
-      "weight": 0.09
-    },
-    {
-      "symbol": "MGEE",
-      "name": "MGEE",
-      "weight": 0.09
+      "symbol": "KNTK",
+      "name": "KNTK",
+      "weight": 0.1
     },
     {
       "symbol": "BCC",
@@ -584,8 +564,28 @@
       "weight": 0.09
     },
     {
-      "symbol": "NGVT",
-      "name": "NGVT",
+      "symbol": "TRN",
+      "name": "TRN",
+      "weight": 0.09
+    },
+    {
+      "symbol": "AVA",
+      "name": "AVA",
+      "weight": 0.09
+    },
+    {
+      "symbol": "MGEE",
+      "name": "MGEE",
+      "weight": 0.09
+    },
+    {
+      "symbol": "CWT",
+      "name": "CWT",
+      "weight": 0.09
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
       "weight": 0.08
     },
     {
@@ -599,8 +599,8 @@
       "weight": 0.08
     },
     {
-      "symbol": "n/a",
-      "name": "n/a",
+      "symbol": "NGVT",
+      "name": "NGVT",
       "weight": 0.08
     },
     {
@@ -609,18 +609,8 @@
       "weight": 0.08
     },
     {
-      "symbol": "OLN",
-      "name": "OLN",
-      "weight": 0.06999999999999999
-    },
-    {
       "symbol": "HTO",
       "name": "HTO",
-      "weight": 0.06999999999999999
-    },
-    {
-      "symbol": "NWN",
-      "name": "NWN",
       "weight": 0.06999999999999999
     },
     {
@@ -629,14 +619,24 @@
       "weight": 0.06999999999999999
     },
     {
-      "symbol": "KALU",
-      "name": "KALU",
+      "symbol": "OLN",
+      "name": "OLN",
+      "weight": 0.06999999999999999
+    },
+    {
+      "symbol": "NWN",
+      "name": "NWN",
       "weight": 0.06
     },
     {
       "symbol": "UUUU",
       "name": "UUUU",
-      "weight": 0.05
+      "weight": 0.06
+    },
+    {
+      "symbol": "KALU",
+      "name": "KALU",
+      "weight": 0.06
     },
     {
       "symbol": "WS",
@@ -649,14 +649,9 @@
       "weight": 0.05
     },
     {
-      "symbol": "ECVT",
-      "name": "ECVT",
-      "weight": 0.04
-    },
-    {
-      "symbol": "GBX",
-      "name": "GBX",
-      "weight": 0.04
+      "symbol": "USLM",
+      "name": "USLM",
+      "weight": 0.05
     },
     {
       "symbol": "APOG",
@@ -674,23 +669,18 @@
       "weight": 0.04
     },
     {
-      "symbol": "USLM",
-      "name": "USLM",
+      "symbol": "GBX",
+      "name": "GBX",
       "weight": 0.04
     },
     {
-      "symbol": "MTW",
-      "name": "MTW",
-      "weight": 0.03
+      "symbol": "ECVT",
+      "name": "ECVT",
+      "weight": 0.04
     },
     {
       "symbol": "CMP",
       "name": "CMP",
-      "weight": 0.03
-    },
-    {
-      "symbol": "ROCK",
-      "name": "ROCK",
       "weight": 0.03
     },
     {
@@ -699,13 +689,13 @@
       "weight": 0.03
     },
     {
-      "symbol": "UTL",
-      "name": "UTL",
+      "symbol": "NPKI",
+      "name": "NPKI",
       "weight": 0.03
     },
     {
-      "symbol": "NPKI",
-      "name": "NPKI",
+      "symbol": "UTL",
+      "name": "UTL",
       "weight": 0.03
     },
     {
@@ -714,23 +704,23 @@
       "weight": 0.03
     },
     {
+      "symbol": "ROCK",
+      "name": "ROCK",
+      "weight": 0.03
+    },
+    {
+      "symbol": "MTW",
+      "name": "MTW",
+      "weight": 0.03
+    },
+    {
       "symbol": "MSEX",
       "name": "MSEX",
       "weight": 0.03
     },
     {
-      "symbol": "KRNT",
-      "name": "KRNT",
-      "weight": 0.03
-    },
-    {
       "symbol": "ASTL",
       "name": "ASTL",
-      "weight": 0.02
-    },
-    {
-      "symbol": "BXC",
-      "name": "BXC",
       "weight": 0.02
     },
     {
@@ -744,13 +734,8 @@
       "weight": 0.02
     },
     {
-      "symbol": "YORW",
-      "name": "YORW",
-      "weight": 0.02
-    },
-    {
-      "symbol": "KOP",
-      "name": "KOP",
+      "symbol": "BXC",
+      "name": "BXC",
       "weight": 0.02
     },
     {
@@ -759,14 +744,19 @@
       "weight": 0.02
     },
     {
+      "symbol": "KRNT",
+      "name": "KRNT",
+      "weight": 0.02
+    },
+    {
       "symbol": "MTUS",
       "name": "MTUS",
       "weight": 0.02
     },
     {
-      "symbol": "n/a",
-      "name": "n/a",
-      "weight": 0.01
+      "symbol": "KOP",
+      "name": "KOP",
+      "weight": 0.02
     },
     {
       "symbol": "ARTNA",
@@ -796,6 +786,11 @@
     {
       "symbol": "SMC",
       "name": "SMC",
+      "weight": 0.01
+    },
+    {
+      "symbol": "YORW",
+      "name": "YORW",
       "weight": 0.01
     },
     {
