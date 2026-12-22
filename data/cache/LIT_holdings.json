@@ -1,22 +1,27 @@
 {
   "symbol": "LIT",
-  "cached_at": "2026-12-14T07:06:47.854182",
+  "cached_at": "2026-12-22T06:03:36.059526",
   "source": "alpha_vantage_etf_profile",
   "holdings": [
     {
       "symbol": "RIO",
       "name": "RIO",
-      "weight": 20.74
+      "weight": 19.73
     },
     {
       "symbol": "ALB",
       "name": "ALB",
-      "weight": 5.06
+      "weight": 4.95
     },
     {
       "symbol": "TSLA",
       "name": "Tesla Inc",
-      "weight": 4.81
+      "weight": 4.9
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": 4.45
     },
     {
       "symbol": "n/a",
@@ -26,122 +31,117 @@
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 4.2299999999999995
+      "weight": 4.12
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 4.08
+      "weight": 4.12
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 4.04
+      "weight": 4.07
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 3.8600000000000003
+      "weight": 3.88
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 3.82
+      "weight": 3.75
     },
     {
       "symbol": "SQM",
       "name": "SQM",
-      "weight": 3.61
+      "weight": 3.74
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 3.55
+      "weight": 3.52
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 3.5000000000000004
+      "weight": 3.34
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 3.4099999999999997
+      "weight": 2.83
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 2.79
-    },
-    {
-      "symbol": "n/a",
-      "name": "n/a",
-      "weight": 2.6100000000000003
-    },
-    {
-      "symbol": "ENS",
-      "name": "ENS",
       "weight": 2.5700000000000003
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 2.54
+      "weight": 2.55
+    },
+    {
+      "symbol": "ENS",
+      "name": "ENS",
+      "weight": 2.5100000000000002
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 2.54
+      "weight": 2.4899999999999998
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 2.45
+      "weight": 2.48
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 2.36
+      "weight": 2.44
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 2.31
+      "weight": 2.27
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 1.73
+      "weight": 1.77
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 1.6500000000000001
+      "weight": 1.69
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 1.6
+      "weight": 1.63
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 1.3299999999999998
+      "weight": 1.38
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 1.17
+      "weight": 1.11
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.95
+      "weight": 0.9199999999999999
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.43
+      "weight": 0.41000000000000003
     },
     {
       "symbol": "n/a",
@@ -156,17 +156,12 @@
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.22999999999999998
+      "weight": 0.22
     },
     {
       "symbol": "LAC",
       "name": "LAC",
-      "weight": 0.22
-    },
-    {
-      "symbol": "n/a",
-      "name": "n/a",
-      "weight": 0.19
+      "weight": 0.2
     },
     {
       "symbol": "n/a",
@@ -176,32 +171,37 @@
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.15
+      "weight": 0.18
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.15
+      "weight": 0.16
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": 0.13999999999999999
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": 0.12
     },
     {
       "symbol": "SLI",
       "name": "SLI",
-      "weight": 0.13
+      "weight": 0.12
     },
     {
       "symbol": "SGML",
       "name": "SGML",
-      "weight": 0.12
+      "weight": 0.11
     },
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.08
-    },
-    {
-      "symbol": "n/a",
-      "name": "n/a",
-      "weight": 0.0
+      "weight": 0.06999999999999999
     },
     {
       "symbol": "n/a",
@@ -216,7 +216,7 @@
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": -0.06999999999999999
+      "weight": 0.0
     }
   ]
 }
