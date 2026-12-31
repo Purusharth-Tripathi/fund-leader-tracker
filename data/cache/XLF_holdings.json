@@ -1,127 +1,127 @@
 {
   "symbol": "XLF",
-  "cached_at": "2026-12-17T06:01:16.787861",
+  "cached_at": "2026-12-31T06:03:16.984476",
   "source": "alpha_vantage_etf_profile",
   "holdings": [
     {
       "symbol": "BRK-B",
       "name": "Berkshire Hathaway Inc Class B",
-      "weight": 13.600000000000001
+      "weight": 13.76
     },
     {
       "symbol": "JPM",
       "name": "JPMorgan Chase & Co",
-      "weight": 10.440000000000001
+      "weight": 10.47
     },
     {
       "symbol": "V",
       "name": "Visa Inc",
-      "weight": 9.51
+      "weight": 9.610000000000001
     },
     {
       "symbol": "MA",
       "name": "Mastercard Inc",
-      "weight": 6.950000000000001
+      "weight": 6.83
     },
     {
       "symbol": "BAC",
       "name": "Bank of America Corp",
-      "weight": 3.82
-    },
-    {
-      "symbol": "WFC",
-      "name": "Wells Fargo & Company",
-      "weight": 3.01
+      "weight": 3.88
     },
     {
       "symbol": "GS",
       "name": "Goldman Sachs Group Inc",
-      "weight": 2.98
+      "weight": 3.05
+    },
+    {
+      "symbol": "WFC",
+      "name": "Wells Fargo & Company",
+      "weight": 3.0300000000000002
     },
     {
       "symbol": "MS",
       "name": "Morgan Stanley",
-      "weight": 2.5100000000000002
+      "weight": 2.58
     },
     {
       "symbol": "C",
       "name": "Citigroup Inc",
-      "weight": 2.37
-    },
-    {
-      "symbol": "AXP",
-      "name": "American Express Company",
-      "weight": 2.06
+      "weight": 2.36
     },
     {
       "symbol": "BLK",
       "name": "BlackRock Inc",
-      "weight": 2.04
+      "weight": 2.07
+    },
+    {
+      "symbol": "AXP",
+      "name": "American Express Company",
+      "weight": 2.02
     },
     {
       "symbol": "SCHW",
       "name": "Charles Schwab Corporation",
-      "weight": 1.95
+      "weight": 1.97
     },
     {
       "symbol": "SPGI",
       "name": "S&P Global Inc",
-      "weight": 1.7999999999999998
+      "weight": 1.78
     },
     {
       "symbol": "PGR",
       "name": "PGR",
-      "weight": 1.71
+      "weight": 1.68
     },
     {
       "symbol": "CB",
       "name": "Chubb Limited",
-      "weight": 1.67
+      "weight": 1.59
     },
     {
       "symbol": "CME",
       "name": "CME Group Inc",
-      "weight": 1.49
+      "weight": 1.4500000000000002
     },
     {
       "symbol": "COF",
       "name": "COF",
-      "weight": 1.35
+      "weight": 1.32
     },
     {
       "symbol": "ICE",
       "name": "Intercontinental Exchange Inc",
-      "weight": 1.32
+      "weight": 1.28
     },
     {
       "symbol": "MRSH",
       "name": "MRSH",
-      "weight": 1.29
+      "weight": 1.27
     },
     {
       "symbol": "BNY",
       "name": "BNY",
-      "weight": 1.23
+      "weight": 1.21
     },
     {
       "symbol": "BX",
       "name": "BX",
-      "weight": 1.09
+      "weight": 1.1199999999999999
     },
     {
       "symbol": "USB",
       "name": "USB",
-      "weight": 1.08
-    },
-    {
-      "symbol": "TRV",
-      "name": "TRV",
       "weight": 1.06
     },
     {
       "symbol": "PNC",
       "name": "PNC",
-      "weight": 1.04
+      "weight": 1.02
+    },
+    {
+      "symbol": "TRV",
+      "name": "TRV",
+      "weight": 1.0
     },
     {
       "symbol": "AJG",
@@ -136,62 +136,57 @@
     {
       "symbol": "AON",
       "name": "Aon plc",
-      "weight": 0.88
-    },
-    {
-      "symbol": "ALL",
-      "name": "ALL",
-      "weight": 0.8500000000000001
+      "weight": 0.8699999999999999
     },
     {
       "symbol": "KKR",
       "name": "KKR",
-      "weight": 0.79
+      "weight": 0.83
+    },
+    {
+      "symbol": "ALL",
+      "name": "ALL",
+      "weight": 0.8200000000000001
     },
     {
       "symbol": "HOOD",
       "name": "Robinhood Markets Inc",
+      "weight": 0.77
+    },
+    {
+      "symbol": "APO",
+      "name": "APO",
       "weight": 0.7100000000000001
     },
     {
       "symbol": "AFL",
       "name": "AFL",
-      "weight": 0.69
-    },
-    {
-      "symbol": "APO",
-      "name": "APO",
-      "weight": 0.69
+      "weight": 0.65
     },
     {
       "symbol": "TFC",
       "name": "TFC",
-      "weight": 0.6799999999999999
+      "weight": 0.65
     },
     {
       "symbol": "NDAQ",
       "name": "NDAQ",
-      "weight": 0.64
+      "weight": 0.63
     },
     {
       "symbol": "MET",
       "name": "MET",
-      "weight": 0.63
+      "weight": 0.62
     },
     {
       "symbol": "MSCI",
       "name": "MSCI Inc",
-      "weight": 0.61
+      "weight": 0.59
     },
     {
       "symbol": "PYPL",
       "name": "PayPal Holdings Inc",
-      "weight": 0.6
-    },
-    {
-      "symbol": "FITB",
-      "name": "FITB",
-      "weight": 0.5499999999999999
+      "weight": 0.59
     },
     {
       "symbol": "STT",
@@ -199,9 +194,14 @@
       "weight": 0.5499999999999999
     },
     {
+      "symbol": "FITB",
+      "name": "FITB",
+      "weight": 0.54
+    },
+    {
       "symbol": "AMP",
       "name": "AMP",
-      "weight": 0.54
+      "weight": 0.53
     },
     {
       "symbol": "XYZ",
@@ -209,39 +209,44 @@
       "weight": 0.52
     },
     {
-      "symbol": "CBOE",
-      "name": "CBOE",
-      "weight": 0.51
-    },
-    {
       "symbol": "AIG",
       "name": "AIG",
-      "weight": 0.51
+      "weight": 0.5
+    },
+    {
+      "symbol": "CBOE",
+      "name": "CBOE",
+      "weight": 0.49
     },
     {
       "symbol": "PRU",
       "name": "PRU",
-      "weight": 0.49
-    },
-    {
-      "symbol": "HIG",
-      "name": "HIG",
-      "weight": 0.45999999999999996
-    },
-    {
-      "symbol": "ACGL",
-      "name": "ACGL",
-      "weight": 0.44999999999999996
+      "weight": 0.48
     },
     {
       "symbol": "IBKR",
       "name": "IBKR",
-      "weight": 0.44999999999999996
+      "weight": 0.48
+    },
+    {
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": 0.45999999999999996
+    },
+    {
+      "symbol": "HIG",
+      "name": "HIG",
+      "weight": 0.43
+    },
+    {
+      "symbol": "ACGL",
+      "name": "ACGL",
+      "weight": 0.42
     },
     {
       "symbol": "WTW",
       "name": "WTW",
-      "weight": 0.42
+      "weight": 0.41000000000000003
     },
     {
       "symbol": "CPAY",
@@ -249,23 +254,13 @@
       "weight": 0.38
     },
     {
-      "symbol": "NTRS",
-      "name": "NTRS",
-      "weight": 0.37
-    },
-    {
       "symbol": "ARES",
       "name": "ARES",
-      "weight": 0.37
+      "weight": 0.38
     },
     {
-      "symbol": "MTB",
-      "name": "MTB",
-      "weight": 0.36
-    },
-    {
-      "symbol": "CINF",
-      "name": "CINF",
+      "symbol": "NTRS",
+      "name": "NTRS",
       "weight": 0.36
     },
     {
@@ -274,14 +269,24 @@
       "weight": 0.35000000000000003
     },
     {
+      "symbol": "MTB",
+      "name": "MTB",
+      "weight": 0.35000000000000003
+    },
+    {
+      "symbol": "CINF",
+      "name": "CINF",
+      "weight": 0.35000000000000003
+    },
+    {
       "symbol": "RJF",
       "name": "RJF",
-      "weight": 0.35000000000000003
+      "weight": 0.33999999999999997
     },
     {
       "symbol": "FISV",
       "name": "Fiserv Inc",
-      "weight": 0.33999999999999997
+      "weight": 0.33
     },
     {
       "symbol": "CFG",
@@ -291,27 +296,22 @@
     {
       "symbol": "COIN",
       "name": "Coinbase Global Inc",
-      "weight": 0.29
-    },
-    {
-      "symbol": "RF",
-      "name": "RF",
       "weight": 0.27999999999999997
     },
     {
       "symbol": "BRO",
       "name": "BRO",
-      "weight": 0.27999999999999997
+      "weight": 0.27
     },
     {
       "symbol": "TROW",
       "name": "TROW",
-      "weight": 0.27
+      "weight": 0.26
     },
     {
-      "symbol": "SYF",
-      "name": "SYF",
-      "weight": 0.27
+      "symbol": "RF",
+      "name": "RF",
+      "weight": 0.26
     },
     {
       "symbol": "GPN",
@@ -319,18 +319,18 @@
       "weight": 0.25
     },
     {
+      "symbol": "SYF",
+      "name": "SYF",
+      "weight": 0.25
+    },
+    {
       "symbol": "PFG",
       "name": "PFG",
-      "weight": 0.25
+      "weight": 0.24
     },
     {
       "symbol": "L",
       "name": "L",
-      "weight": 0.22999999999999998
-    },
-    {
-      "symbol": "WRB",
-      "name": "WRB",
       "weight": 0.22
     },
     {
@@ -339,19 +339,24 @@
       "weight": 0.21
     },
     {
-      "symbol": "AIZ",
-      "name": "AIZ",
-      "weight": 0.2
+      "symbol": "WRB",
+      "name": "WRB",
+      "weight": 0.21
     },
     {
       "symbol": "RKT",
       "name": "RKT",
+      "weight": 0.2
+    },
+    {
+      "symbol": "AIZ",
+      "name": "AIZ",
       "weight": 0.19
     },
     {
       "symbol": "EG",
       "name": "EG",
-      "weight": 0.19
+      "weight": 0.16999999999999998
     },
     {
       "symbol": "IVZ",
@@ -364,34 +369,29 @@
       "weight": 0.16
     },
     {
-      "symbol": "FDS",
-      "name": "FDS",
-      "weight": 0.15
-    },
-    {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.15
+      "weight": 0.16
     },
     {
-      "symbol": "JKHY",
-      "name": "JKHY",
-      "weight": 0.15
+      "symbol": "FDS",
+      "name": "FDS",
+      "weight": 0.13999999999999999
     },
     {
       "symbol": "GL",
       "name": "GL",
-      "weight": 0.15
+      "weight": 0.13999999999999999
+    },
+    {
+      "symbol": "JKHY",
+      "name": "JKHY",
+      "weight": 0.13999999999999999
     },
     {
       "symbol": "BEN",
       "name": "BEN",
       "weight": 0.12
-    },
-    {
-      "symbol": "n/a",
-      "name": "n/a",
-      "weight": 0.1
     },
     {
       "symbol": "ERIE",

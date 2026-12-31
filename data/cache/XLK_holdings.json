@@ -1,147 +1,147 @@
 {
   "symbol": "XLK",
-  "cached_at": "2026-12-17T06:00:41.557068",
+  "cached_at": "2026-12-31T06:00:30.040944",
   "source": "alpha_vantage_etf_profile",
   "holdings": [
     {
       "symbol": "AAPL",
       "name": "Apple Inc",
-      "weight": 17.61
-    },
-    {
-      "symbol": "MSFT",
-      "name": "Microsoft Corporation",
-      "weight": 11.59
+      "weight": 15.82
     },
     {
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
-      "weight": 10.74
+      "weight": 10.99
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft Corporation",
+      "weight": 10.75
     },
     {
       "symbol": "AVGO",
       "name": "Broadcom Inc",
-      "weight": 5.43
+      "weight": 6.1
     },
     {
       "symbol": "AMD",
       "name": "Advanced Micro Devices Inc",
-      "weight": 4.26
+      "weight": 4.9399999999999995
     },
     {
       "symbol": "MU",
       "name": "MU",
-      "weight": 3.7600000000000002
+      "weight": 4.25
     },
     {
       "symbol": "CSCO",
       "name": "Cisco Systems Inc",
-      "weight": 3.27
+      "weight": 3.29
     },
     {
       "symbol": "PLTR",
       "name": "PLTR",
-      "weight": 2.98
+      "weight": 2.9899999999999998
     },
     {
       "symbol": "PANW",
       "name": "PANW",
-      "weight": 2.56
+      "weight": 2.53
     },
     {
       "symbol": "INTC",
       "name": "Intel Corporation",
-      "weight": 1.8900000000000001
-    },
-    {
-      "symbol": "IBM",
-      "name": "International Business Machines Corp",
-      "weight": 1.8800000000000001
+      "weight": 1.94
     },
     {
       "symbol": "TXN",
       "name": "Texas Instruments Inc",
-      "weight": 1.76
-    },
-    {
-      "symbol": "CRWD",
-      "name": "CRWD",
-      "weight": 1.71
+      "weight": 1.77
     },
     {
       "symbol": "AMAT",
       "name": "AMAT",
-      "weight": 1.69
+      "weight": 1.73
+    },
+    {
+      "symbol": "IBM",
+      "name": "International Business Machines Corp",
+      "weight": 1.7000000000000002
     },
     {
       "symbol": "LRCX",
       "name": "LRCX",
-      "weight": 1.59
+      "weight": 1.67
     },
     {
-      "symbol": "ANET",
-      "name": "ANET",
-      "weight": 1.41
+      "symbol": "CRWD",
+      "name": "CRWD",
+      "weight": 1.6400000000000001
     },
     {
       "symbol": "ORCL",
       "name": "Oracle Corporation",
-      "weight": 1.3599999999999999
+      "weight": 1.5699999999999998
     },
     {
-      "symbol": "APH",
-      "name": "APH",
-      "weight": 1.29
+      "symbol": "ANET",
+      "name": "ANET",
+      "weight": 1.53
     },
     {
       "symbol": "KLAC",
       "name": "KLAC",
+      "weight": 1.32
+    },
+    {
+      "symbol": "APH",
+      "name": "APH",
       "weight": 1.27
     },
     {
       "symbol": "QCOM",
       "name": "QUALCOMM Inc",
-      "weight": 1.16
+      "weight": 1.2
     },
     {
       "symbol": "ADI",
       "name": "Analog Devices Inc",
-      "weight": 1.1400000000000001
-    },
-    {
-      "symbol": "ACN",
-      "name": "Accenture plc",
-      "weight": 1.05
-    },
-    {
-      "symbol": "CRM",
-      "name": "Salesforce Inc",
-      "weight": 0.9900000000000001
+      "weight": 1.18
     },
     {
       "symbol": "MRVL",
       "name": "MRVL",
-      "weight": 0.91
+      "weight": 1.03
     },
     {
       "symbol": "STX",
       "name": "STX",
-      "weight": 0.8200000000000001
+      "weight": 0.95
     },
     {
       "symbol": "WDC",
       "name": "WDC",
-      "weight": 0.77
+      "weight": 0.91
     },
     {
-      "symbol": "FTNT",
-      "name": "FTNT",
-      "weight": 0.76
+      "symbol": "CRM",
+      "name": "Salesforce Inc",
+      "weight": 0.8699999999999999
+    },
+    {
+      "symbol": "ACN",
+      "name": "Accenture plc",
+      "weight": 0.8699999999999999
     },
     {
       "symbol": "SNDK",
       "name": "SNDK",
-      "weight": 0.7100000000000001
+      "weight": 0.75
+    },
+    {
+      "symbol": "FTNT",
+      "name": "FTNT",
+      "weight": 0.74
     },
     {
       "symbol": "DELL",
@@ -151,7 +151,7 @@
     {
       "symbol": "MSI",
       "name": "MSI",
-      "weight": 0.65
+      "weight": 0.61
     },
     {
       "symbol": "SNPS",
@@ -159,8 +159,8 @@
       "weight": 0.61
     },
     {
-      "symbol": "NOW",
-      "name": "ServiceNow Inc",
+      "symbol": "GLW",
+      "name": "GLW",
       "weight": 0.59
     },
     {
@@ -169,133 +169,138 @@
       "weight": 0.59
     },
     {
+      "symbol": "NOW",
+      "name": "ServiceNow Inc",
+      "weight": 0.5499999999999999
+    },
+    {
       "symbol": "ADBE",
       "name": "Adobe Inc",
-      "weight": 0.58
-    },
-    {
-      "symbol": "GLW",
-      "name": "GLW",
-      "weight": 0.5700000000000001
-    },
-    {
-      "symbol": "INTU",
-      "name": "Intuit Inc",
-      "weight": 0.5499999999999999
+      "weight": 0.54
     },
     {
       "symbol": "MPWR",
       "name": "MPWR",
-      "weight": 0.44999999999999996
+      "weight": 0.51
+    },
+    {
+      "symbol": "INTU",
+      "name": "Intuit Inc",
+      "weight": 0.5
     },
     {
       "symbol": "NXPI",
       "name": "NXPI",
-      "weight": 0.44999999999999996
+      "weight": 0.45999999999999996
     },
     {
       "symbol": "DDOG",
       "name": "DDOG",
-      "weight": 0.42
-    },
-    {
-      "symbol": "TEL",
-      "name": "TEL",
-      "weight": 0.41000000000000003
+      "weight": 0.44999999999999996
     },
     {
       "symbol": "HPE",
       "name": "HPE",
-      "weight": 0.41000000000000003
-    },
-    {
-      "symbol": "KEYS",
-      "name": "KEYS",
-      "weight": 0.35000000000000003
-    },
-    {
-      "symbol": "ADSK",
-      "name": "ADSK",
-      "weight": 0.35000000000000003
+      "weight": 0.42
     },
     {
       "symbol": "LITE",
       "name": "LITE",
-      "weight": 0.35000000000000003
+      "weight": 0.41000000000000003
+    },
+    {
+      "symbol": "TEL",
+      "name": "TEL",
+      "weight": 0.4
     },
     {
       "symbol": "COHR",
       "name": "COHR",
-      "weight": 0.33999999999999997
+      "weight": 0.38
+    },
+    {
+      "symbol": "KEYS",
+      "name": "KEYS",
+      "weight": 0.38
+    },
+    {
+      "symbol": "ADSK",
+      "name": "ADSK",
+      "weight": 0.31
     },
     {
       "symbol": "ROP",
       "name": "ROP",
-      "weight": 0.33
-    },
-    {
-      "symbol": "P",
-      "name": "P",
-      "weight": 0.26
-    },
-    {
-      "symbol": "TER",
-      "name": "TER",
-      "weight": 0.24
-    },
-    {
-      "symbol": "WDAY",
-      "name": "WDAY",
-      "weight": 0.24
+      "weight": 0.29
     },
     {
       "symbol": "CIEN",
       "name": "CIEN",
-      "weight": 0.24
+      "weight": 0.27999999999999997
+    },
+    {
+      "symbol": "P",
+      "name": "P",
+      "weight": 0.27999999999999997
+    },
+    {
+      "symbol": "TER",
+      "name": "TER",
+      "weight": 0.27
     },
     {
       "symbol": "NTAP",
       "name": "NTAP",
-      "weight": 0.24
+      "weight": 0.25
     },
     {
       "symbol": "MCHP",
       "name": "MCHP",
+      "weight": 0.22999999999999998
+    },
+    {
+      "symbol": "FLEX",
+      "name": "FLEX",
+      "weight": 0.22
+    },
+    {
+      "symbol": "JBL",
+      "name": "JBL",
+      "weight": 0.22
+    },
+    {
+      "symbol": "WDAY",
+      "name": "WDAY",
       "weight": 0.22
     },
     {
       "symbol": "TDY",
       "name": "TDY",
-      "weight": 0.21
-    },
-    {
-      "symbol": "CTSH",
-      "name": "CTSH",
       "weight": 0.2
     },
     {
       "symbol": "HPQ",
       "name": "HPQ",
-      "weight": 0.19
+      "weight": 0.18
     },
     {
       "symbol": "VRSN",
       "name": "VRSN",
-      "weight": 0.19
-    },
-    {
-      "symbol": "FLEX",
-      "name": "FLEX",
       "weight": 0.18
-    },
-    {
-      "symbol": "JBL",
-      "name": "JBL",
-      "weight": 0.16999999999999998
     },
     {
       "symbol": "ON",
       "name": "ON",
+      "weight": 0.18
+    },
+    {
+      "symbol": "CTSH",
+      "name": "CTSH",
+      "weight": 0.16999999999999998
+    },
+    {
+      "symbol": "FFIV",
+      "name": "FFIV",
       "weight": 0.16999999999999998
     },
     {
@@ -304,14 +309,9 @@
       "weight": 0.16
     },
     {
-      "symbol": "FFIV",
-      "name": "FFIV",
-      "weight": 0.16
-    },
-    {
       "symbol": "Q",
       "name": "Q",
-      "weight": 0.15
+      "weight": 0.16
     },
     {
       "symbol": "CDW",
@@ -321,12 +321,7 @@
     {
       "symbol": "PTC",
       "name": "PTC",
-      "weight": 0.15
-    },
-    {
-      "symbol": "GEN",
-      "name": "GEN",
-      "weight": 0.12
+      "weight": 0.13999999999999999
     },
     {
       "symbol": "TWLO",
@@ -344,18 +339,18 @@
       "weight": 0.11
     },
     {
-      "symbol": "TYL",
-      "name": "TYL",
-      "weight": 0.11
-    },
-    {
       "symbol": "FSLR",
       "name": "First Solar Inc",
       "weight": 0.11
     },
     {
-      "symbol": "FICO",
-      "name": "FICO",
+      "symbol": "GEN",
+      "name": "GEN",
+      "weight": 0.11
+    },
+    {
+      "symbol": "SMCI",
+      "name": "SMCI",
       "weight": 0.1
     },
     {
@@ -364,9 +359,9 @@
       "weight": 0.1
     },
     {
-      "symbol": "GDDY",
-      "name": "GDDY",
-      "weight": 0.09
+      "symbol": "TYL",
+      "name": "TYL",
+      "weight": 0.1
     },
     {
       "symbol": "TRMB",
@@ -374,14 +369,19 @@
       "weight": 0.09
     },
     {
-      "symbol": "SMCI",
-      "name": "SMCI",
+      "symbol": "FICO",
+      "name": "FICO",
       "weight": 0.09
+    },
+    {
+      "symbol": "GDDY",
+      "name": "GDDY",
+      "weight": 0.08
     },
     {
       "symbol": "IT",
       "name": "IT",
-      "weight": 0.08
+      "weight": 0.06999999999999999
     },
     {
       "symbol": "n/a",
@@ -396,7 +396,7 @@
     {
       "symbol": "n/a",
       "name": "n/a",
-      "weight": 0.02
+      "weight": 0.01
     }
   ]
 }

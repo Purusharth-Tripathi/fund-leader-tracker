@@ -1,41 +1,36 @@
 {
   "symbol": "KRE",
-  "cached_at": "2026-12-17T06:01:57.432110",
+  "cached_at": "2026-12-31T06:04:01.807260",
   "source": "alpha_vantage_etf_profile",
   "holdings": [
     {
       "symbol": "FBP",
       "name": "FBP",
-      "weight": 1.49
+      "weight": 1.48
     },
     {
-      "symbol": "VLY",
-      "name": "VLY",
-      "weight": 1.2
-    },
-    {
-      "symbol": "PB",
-      "name": "PB",
-      "weight": 1.17
-    },
-    {
-      "symbol": "UBSI",
-      "name": "UBSI",
-      "weight": 1.17
-    },
-    {
-      "symbol": "UCB",
-      "name": "UCB",
-      "weight": 1.17
-    },
-    {
-      "symbol": "EBC",
-      "name": "EBC",
-      "weight": 1.16
+      "symbol": "EWBC",
+      "name": "EWBC",
+      "weight": 1.18
     },
     {
       "symbol": "OZK",
       "name": "OZK",
+      "weight": 1.18
+    },
+    {
+      "symbol": "UBSI",
+      "name": "UBSI",
+      "weight": 1.18
+    },
+    {
+      "symbol": "VLY",
+      "name": "VLY",
+      "weight": 1.17
+    },
+    {
+      "symbol": "PB",
+      "name": "PB",
       "weight": 1.16
     },
     {
@@ -44,39 +39,34 @@
       "weight": 1.16
     },
     {
-      "symbol": "EWBC",
-      "name": "EWBC",
-      "weight": 1.15
-    },
-    {
-      "symbol": "PNFP",
-      "name": "PNFP",
-      "weight": 1.15
-    },
-    {
-      "symbol": "HOMB",
-      "name": "HOMB",
-      "weight": 1.15
-    },
-    {
       "symbol": "GBCI",
       "name": "GBCI",
       "weight": 1.15
     },
     {
-      "symbol": "NIC",
-      "name": "NIC",
-      "weight": 1.15
+      "symbol": "EBC",
+      "name": "EBC",
+      "weight": 1.1400000000000001
     },
     {
-      "symbol": "FIBK",
-      "name": "FIBK",
+      "symbol": "COLB",
+      "name": "COLB",
       "weight": 1.1400000000000001
     },
     {
       "symbol": "WSFS",
       "name": "WSFS",
       "weight": 1.1400000000000001
+    },
+    {
+      "symbol": "UCB",
+      "name": "UCB",
+      "weight": 1.13
+    },
+    {
+      "symbol": "PNFP",
+      "name": "PNFP",
+      "weight": 1.13
     },
     {
       "symbol": "TXCP",
@@ -89,68 +79,63 @@
       "weight": 1.13
     },
     {
-      "symbol": "COLB",
-      "name": "COLB",
+      "symbol": "HOMB",
+      "name": "HOMB",
+      "weight": 1.13
+    },
+    {
+      "symbol": "AX",
+      "name": "AX",
       "weight": 1.13
     },
     {
       "symbol": "ASB",
       "name": "ASB",
-      "weight": 1.13
+      "weight": 1.1199999999999999
     },
     {
-      "symbol": "ABCB",
-      "name": "ABCB",
+      "symbol": "FIBK",
+      "name": "FIBK",
       "weight": 1.1199999999999999
+    },
+    {
+      "symbol": "CVBF",
+      "name": "CVBF",
+      "weight": 1.11
     },
     {
       "symbol": "TFC",
       "name": "TFC",
-      "weight": 1.1199999999999999
-    },
-    {
-      "symbol": "SSB",
-      "name": "SSB",
       "weight": 1.11
     },
     {
-      "symbol": "BKU",
-      "name": "BKU",
+      "symbol": "NIC",
+      "name": "NIC",
       "weight": 1.11
-    },
-    {
-      "symbol": "AX",
-      "name": "AX",
-      "weight": 1.11
-    },
-    {
-      "symbol": "ONB",
-      "name": "ONB",
-      "weight": 1.0999999999999999
-    },
-    {
-      "symbol": "AUB",
-      "name": "AUB",
-      "weight": 1.0999999999999999
     },
     {
       "symbol": "FNB",
       "name": "FNB",
-      "weight": 1.09
+      "weight": 1.0999999999999999
     },
     {
-      "symbol": "RF",
-      "name": "RF",
-      "weight": 1.09
+      "symbol": "SSB",
+      "name": "SSB",
+      "weight": 1.0999999999999999
     },
     {
-      "symbol": "ZION",
-      "name": "ZION",
-      "weight": 1.09
+      "symbol": "BKU",
+      "name": "BKU",
+      "weight": 1.0999999999999999
     },
     {
-      "symbol": "UMBF",
-      "name": "UMBF",
+      "symbol": "ABCB",
+      "name": "ABCB",
+      "weight": 1.0999999999999999
+    },
+    {
+      "symbol": "ONB",
+      "name": "ONB",
       "weight": 1.09
     },
     {
@@ -164,48 +149,43 @@
       "weight": 1.09
     },
     {
-      "symbol": "CVBF",
-      "name": "CVBF",
-      "weight": 1.09
-    },
-    {
       "symbol": "FHN",
       "name": "FHN",
-      "weight": 1.0699999999999998
-    },
-    {
-      "symbol": "BPOP",
-      "name": "BPOP",
-      "weight": 1.0699999999999998
-    },
-    {
-      "symbol": "MTB",
-      "name": "MTB",
-      "weight": 1.0699999999999998
+      "weight": 1.09
     },
     {
       "symbol": "BOKF",
       "name": "BOKF",
-      "weight": 1.06
+      "weight": 1.09
     },
     {
-      "symbol": "WSBC",
-      "name": "WSBC",
-      "weight": 1.06
+      "symbol": "AUB",
+      "name": "AUB",
+      "weight": 1.08
+    },
+    {
+      "symbol": "ZION",
+      "name": "ZION",
+      "weight": 1.08
+    },
+    {
+      "symbol": "UMBF",
+      "name": "UMBF",
+      "weight": 1.08
+    },
+    {
+      "symbol": "CFR",
+      "name": "CFR",
+      "weight": 1.0699999999999998
+    },
+    {
+      "symbol": "RF",
+      "name": "RF",
+      "weight": 1.0699999999999998
     },
     {
       "symbol": "CFG",
       "name": "CFG",
-      "weight": 1.05
-    },
-    {
-      "symbol": "SBCF",
-      "name": "SBCF",
-      "weight": 1.05
-    },
-    {
-      "symbol": "BANC",
-      "name": "BANC",
       "weight": 1.05
     },
     {
@@ -214,94 +194,114 @@
       "weight": 1.05
     },
     {
-      "symbol": "FFBC",
-      "name": "FFBC",
+      "symbol": "BPOP",
+      "name": "BPOP",
       "weight": 1.05
     },
     {
-      "symbol": "CFR",
-      "name": "CFR",
-      "weight": 1.04
+      "symbol": "MTB",
+      "name": "MTB",
+      "weight": 1.05
     },
     {
-      "symbol": "CATY",
-      "name": "CATY",
-      "weight": 1.03
-    },
-    {
-      "symbol": "RNST",
-      "name": "RNST",
-      "weight": 1.01
+      "symbol": "SBCF",
+      "name": "SBCF",
+      "weight": 1.05
     },
     {
       "symbol": "WAL",
       "name": "WAL",
-      "weight": 1.01
+      "weight": 1.04
+    },
+    {
+      "symbol": "BANC",
+      "name": "BANC",
+      "weight": 1.04
+    },
+    {
+      "symbol": "FFBC",
+      "name": "FFBC",
+      "weight": 1.03
+    },
+    {
+      "symbol": "WSBC",
+      "name": "WSBC",
+      "weight": 1.03
+    },
+    {
+      "symbol": "CATY",
+      "name": "CATY",
+      "weight": 1.02
     },
     {
       "symbol": "INDB",
       "name": "INDB",
-      "weight": 1.0
+      "weight": 0.9900000000000001
     },
     {
-      "symbol": "SFNC",
-      "name": "SFNC",
+      "symbol": "RNST",
+      "name": "RNST",
       "weight": 0.97
-    },
-    {
-      "symbol": "HWC",
-      "name": "HWC",
-      "weight": 0.9299999999999999
     },
     {
       "symbol": "CBC",
       "name": "CBC",
-      "weight": 0.9199999999999999
-    },
-    {
-      "symbol": "BOH",
-      "name": "BOH",
-      "weight": 0.91
+      "weight": 0.96
     },
     {
       "symbol": "FLG",
       "name": "FLG",
-      "weight": 0.91
+      "weight": 0.95
+    },
+    {
+      "symbol": "SFNC",
+      "name": "SFNC",
+      "weight": 0.9299999999999999
     },
     {
       "symbol": "CLBK",
       "name": "CLBK",
+      "weight": 0.9199999999999999
+    },
+    {
+      "symbol": "HWC",
+      "name": "HWC",
+      "weight": 0.91
+    },
+    {
+      "symbol": "BOH",
+      "name": "BOH",
       "weight": 0.8999999999999999
     },
     {
       "symbol": "FFIN",
       "name": "FFIN",
-      "weight": 0.8999999999999999
+      "weight": 0.89
     },
     {
       "symbol": "TBBK",
       "name": "TBBK",
-      "weight": 0.8500000000000001
+      "weight": 0.89
     },
     {
       "symbol": "IBOC",
       "name": "IBOC",
-      "weight": 0.8500000000000001
-    },
-    {
-      "symbol": "BBT",
-      "name": "BBT",
-      "weight": 0.84
+      "weight": 0.88
     },
     {
       "symbol": "CUBI",
       "name": "CUBI",
-      "weight": 0.83
+      "weight": 0.8699999999999999
+    },
+    {
+      "symbol": "BBT",
+      "name": "BBT",
+      "weight": 0.8500000000000001
     },
     {
       "symbol": "BUSE",
       "name": "BUSE",
-      "weight": 0.8200000000000001
+      "weight": 0.8099999999999999
     },
     {
       "symbol": "SFBS",
@@ -311,32 +311,27 @@
     {
       "symbol": "PFS",
       "name": "PFS",
-      "weight": 0.77
+      "weight": 0.76
     },
     {
       "symbol": "TOWN",
       "name": "TOWN",
-      "weight": 0.75
+      "weight": 0.74
     },
     {
       "symbol": "BANR",
       "name": "BANR",
-      "weight": 0.74
-    },
-    {
-      "symbol": "FBK",
-      "name": "FBK",
-      "weight": 0.66
+      "weight": 0.73
     },
     {
       "symbol": "OCFC",
       "name": "OCFC",
-      "weight": 0.66
+      "weight": 0.69
     },
     {
-      "symbol": "BANF",
-      "name": "BANF",
-      "weight": 0.64
+      "symbol": "FBK",
+      "name": "FBK",
+      "weight": 0.65
     },
     {
       "symbol": "NBTB",
@@ -351,16 +346,21 @@
     {
       "symbol": "ESQ",
       "name": "ESQ",
-      "weight": 0.62
-    },
-    {
-      "symbol": "TRMK",
-      "name": "TRMK",
-      "weight": 0.59
+      "weight": 0.61
     },
     {
       "symbol": "PRK",
       "name": "PRK",
+      "weight": 0.6
+    },
+    {
+      "symbol": "BANF",
+      "name": "BANF",
+      "weight": 0.6
+    },
+    {
+      "symbol": "WAFD",
+      "name": "WAFD",
       "weight": 0.59
     },
     {
@@ -369,28 +369,23 @@
       "weight": 0.58
     },
     {
+      "symbol": "TRMK",
+      "name": "TRMK",
+      "weight": 0.5700000000000001
+    },
+    {
       "symbol": "CBU",
       "name": "CBU",
-      "weight": 0.5700000000000001
-    },
-    {
-      "symbol": "WAFD",
-      "name": "WAFD",
-      "weight": 0.5700000000000001
-    },
-    {
-      "symbol": "FRME",
-      "name": "FRME",
-      "weight": 0.5499999999999999
+      "weight": 0.5599999999999999
     },
     {
       "symbol": "NBN",
       "name": "NBN",
-      "weight": 0.53
+      "weight": 0.5499999999999999
     },
     {
-      "symbol": "FCF",
-      "name": "FCF",
+      "symbol": "FRME",
+      "name": "FRME",
       "weight": 0.53
     },
     {
@@ -399,14 +394,24 @@
       "weight": 0.53
     },
     {
+      "symbol": "FCF",
+      "name": "FCF",
+      "weight": 0.52
+    },
+    {
+      "symbol": "TFIN",
+      "name": "TFIN",
+      "weight": 0.51
+    },
+    {
       "symbol": "CNOB",
       "name": "CNOB",
-      "weight": 0.52
+      "weight": 0.51
     },
     {
       "symbol": "NBHC",
       "name": "NBHC",
-      "weight": 0.5
+      "weight": 0.51
     },
     {
       "symbol": "OFG",
@@ -416,12 +421,7 @@
     {
       "symbol": "TFSL",
       "name": "TFSL",
-      "weight": 0.49
-    },
-    {
-      "symbol": "TFIN",
-      "name": "TFIN",
-      "weight": 0.48
+      "weight": 0.5
     },
     {
       "symbol": "EFSC",
@@ -429,49 +429,54 @@
       "weight": 0.47000000000000003
     },
     {
-      "symbol": "STBA",
-      "name": "STBA",
-      "weight": 0.45999999999999996
-    },
-    {
       "symbol": "SYBT",
       "name": "SYBT",
       "weight": 0.44999999999999996
     },
     {
-      "symbol": "HBNC",
-      "name": "HBNC",
-      "weight": 0.44999999999999996
-    },
-    {
-      "symbol": "BFC",
-      "name": "BFC",
+      "symbol": "STBA",
+      "name": "STBA",
       "weight": 0.44999999999999996
     },
     {
       "symbol": "MCB",
       "name": "MCB",
-      "weight": 0.43
-    },
-    {
-      "symbol": "DCOM",
-      "name": "DCOM",
-      "weight": 0.43
+      "weight": 0.44
     },
     {
       "symbol": "HOPE",
       "name": "HOPE",
-      "weight": 0.43
+      "weight": 0.44
     },
     {
-      "symbol": "SRCE",
-      "name": "SRCE",
-      "weight": 0.42
+      "symbol": "HBNC",
+      "name": "HBNC",
+      "weight": 0.44
     },
     {
       "symbol": "TCBK",
       "name": "TCBK",
+      "weight": 0.43
+    },
+    {
+      "symbol": "BFC",
+      "name": "BFC",
+      "weight": 0.43
+    },
+    {
+      "symbol": "QCRH",
+      "name": "QCRH",
       "weight": 0.42
+    },
+    {
+      "symbol": "SRCE",
+      "name": "SRCE",
+      "weight": 0.41000000000000003
+    },
+    {
+      "symbol": "DCOM",
+      "name": "DCOM",
+      "weight": 0.41000000000000003
     },
     {
       "symbol": "LKFN",
@@ -479,14 +484,9 @@
       "weight": 0.41000000000000003
     },
     {
-      "symbol": "QCRH",
-      "name": "QCRH",
-      "weight": 0.41000000000000003
-    },
-    {
       "symbol": "BY",
       "name": "BY",
-      "weight": 0.38999999999999996
+      "weight": 0.4
     },
     {
       "symbol": "BHRB",
@@ -501,11 +501,11 @@
     {
       "symbol": "PFBC",
       "name": "PFBC",
-      "weight": 0.36
+      "weight": 0.37
     },
     {
-      "symbol": "HTH",
-      "name": "HTH",
+      "symbol": "WABC",
+      "name": "WABC",
       "weight": 0.33999999999999997
     },
     {
@@ -514,14 +514,29 @@
       "weight": 0.33999999999999997
     },
     {
+      "symbol": "HIFS",
+      "name": "HIFS",
+      "weight": 0.33
+    },
+    {
+      "symbol": "EGBN",
+      "name": "EGBN",
+      "weight": 0.33
+    },
+    {
+      "symbol": "HTH",
+      "name": "HTH",
+      "weight": 0.33
+    },
+    {
       "symbol": "OSBC",
       "name": "OSBC",
       "weight": 0.33
     },
     {
-      "symbol": "WABC",
-      "name": "WABC",
-      "weight": 0.33
+      "symbol": "AMTB",
+      "name": "AMTB",
+      "weight": 0.32
     },
     {
       "symbol": "PEBO",
@@ -529,23 +544,8 @@
       "weight": 0.32
     },
     {
-      "symbol": "HIFS",
-      "name": "HIFS",
-      "weight": 0.32
-    },
-    {
-      "symbol": "EGBN",
-      "name": "EGBN",
-      "weight": 0.32
-    },
-    {
-      "symbol": "AMTB",
-      "name": "AMTB",
-      "weight": 0.31
-    },
-    {
-      "symbol": "RBCAA",
-      "name": "RBCAA",
+      "symbol": "OBK",
+      "name": "OBK",
       "weight": 0.31
     },
     {
@@ -559,8 +559,8 @@
       "weight": 0.3
     },
     {
-      "symbol": "HFWA",
-      "name": "HFWA",
+      "symbol": "RBCAA",
+      "name": "RBCAA",
       "weight": 0.3
     },
     {
@@ -569,14 +569,9 @@
       "weight": 0.3
     },
     {
-      "symbol": "OBK",
-      "name": "OBK",
-      "weight": 0.29
-    },
-    {
-      "symbol": "LOB",
-      "name": "LOB",
-      "weight": 0.29
+      "symbol": "HFWA",
+      "name": "HFWA",
+      "weight": 0.3
     },
     {
       "symbol": "CWBC",
@@ -584,8 +579,13 @@
       "weight": 0.29
     },
     {
-      "symbol": "PGC",
-      "name": "PGC",
+      "symbol": "LOB",
+      "name": "LOB",
+      "weight": 0.27999999999999997
+    },
+    {
+      "symbol": "CCB",
+      "name": "CCB",
       "weight": 0.27999999999999997
     },
     {
@@ -594,8 +594,8 @@
       "weight": 0.27
     },
     {
-      "symbol": "AMAL",
-      "name": "AMAL",
+      "symbol": "PGC",
+      "name": "PGC",
       "weight": 0.27
     },
     {
@@ -604,18 +604,28 @@
       "weight": 0.27
     },
     {
+      "symbol": "SFST",
+      "name": "SFST",
+      "weight": 0.27
+    },
+    {
       "symbol": "THFF",
       "name": "THFF",
       "weight": 0.27
     },
     {
-      "symbol": "SFST",
-      "name": "SFST",
+      "symbol": "CTBI",
+      "name": "CTBI",
       "weight": 0.26
     },
     {
-      "symbol": "CTBI",
-      "name": "CTBI",
+      "symbol": "SMBC",
+      "name": "SMBC",
+      "weight": 0.26
+    },
+    {
+      "symbol": "AMAL",
+      "name": "AMAL",
       "weight": 0.26
     },
     {
@@ -624,19 +634,9 @@
       "weight": 0.26
     },
     {
-      "symbol": "CCB",
-      "name": "CCB",
-      "weight": 0.26
-    },
-    {
-      "symbol": "SMBC",
-      "name": "SMBC",
-      "weight": 0.25
-    },
-    {
       "symbol": "MCHB",
       "name": "MCHB",
-      "weight": 0.25
+      "weight": 0.26
     },
     {
       "symbol": "GSBC",
@@ -649,13 +649,13 @@
       "weight": 0.25
     },
     {
-      "symbol": "FSBC",
-      "name": "FSBC",
-      "weight": 0.24
-    },
-    {
       "symbol": "HTB",
       "name": "HTB",
+      "weight": 0.25
+    },
+    {
+      "symbol": "FSBC",
+      "name": "FSBC",
       "weight": 0.24
     },
     {
@@ -674,24 +674,34 @@
       "weight": 0.22999999999999998
     },
     {
-      "symbol": "FMNB",
-      "name": "FMNB",
-      "weight": 0.22999999999999998
-    },
-    {
       "symbol": "CFFN",
       "name": "CFFN",
       "weight": 0.22
     },
     {
-      "symbol": "CPF",
-      "name": "CPF",
+      "symbol": "FMNB",
+      "name": "FMNB",
       "weight": 0.22
     },
     {
       "symbol": "NBBK",
       "name": "NBBK",
+      "weight": 0.22
+    },
+    {
+      "symbol": "CPF",
+      "name": "CPF",
       "weight": 0.21
+    },
+    {
+      "symbol": "CAC",
+      "name": "CAC",
+      "weight": 0.2
+    },
+    {
+      "symbol": "HBCP",
+      "name": "HBCP",
+      "weight": 0.2
     },
     {
       "symbol": "WASH",
@@ -699,29 +709,14 @@
       "weight": 0.2
     },
     {
-      "symbol": "CCNE",
-      "name": "CCNE",
-      "weight": 0.19
-    },
-    {
-      "symbol": "CAC",
-      "name": "CAC",
-      "weight": 0.19
-    },
-    {
-      "symbol": "HBCP",
-      "name": "HBCP",
+      "symbol": "ORRF",
+      "name": "ORRF",
       "weight": 0.19
     },
     {
       "symbol": "EQBK",
       "name": "EQBK",
-      "weight": 0.18
-    },
-    {
-      "symbol": "SPFI",
-      "name": "SPFI",
-      "weight": 0.18
+      "weight": 0.19
     },
     {
       "symbol": "HBT",
@@ -729,13 +724,13 @@
       "weight": 0.18
     },
     {
-      "symbol": "ORRF",
-      "name": "ORRF",
+      "symbol": "CCNE",
+      "name": "CCNE",
       "weight": 0.18
     },
     {
-      "symbol": "MPB",
-      "name": "MPB",
+      "symbol": "SPFI",
+      "name": "SPFI",
       "weight": 0.18
     },
     {
@@ -749,6 +744,11 @@
       "weight": 0.16999999999999998
     },
     {
+      "symbol": "MPB",
+      "name": "MPB",
+      "weight": 0.16999999999999998
+    },
+    {
       "symbol": "KRNY",
       "name": "KRNY",
       "weight": 0.16999999999999998
@@ -759,19 +759,34 @@
       "weight": 0.16999999999999998
     },
     {
+      "symbol": "CCBG",
+      "name": "CCBG",
+      "weight": 0.16
+    },
+    {
       "symbol": "SBSI",
       "name": "SBSI",
       "weight": 0.16
     },
     {
-      "symbol": "CCBG",
-      "name": "CCBG",
+      "symbol": "n/a",
+      "name": "n/a",
+      "weight": 0.16
+    },
+    {
+      "symbol": "BCAL",
+      "name": "BCAL",
       "weight": 0.15
     },
     {
       "symbol": "CBAN",
       "name": "CBAN",
       "weight": 0.15
+    },
+    {
+      "symbol": "BHB",
+      "name": "BHB",
+      "weight": 0.13999999999999999
     },
     {
       "symbol": "ACNB",
@@ -784,23 +799,18 @@
       "weight": 0.13999999999999999
     },
     {
-      "symbol": "BHB",
-      "name": "BHB",
+      "symbol": "TCBX",
+      "name": "TCBX",
       "weight": 0.13999999999999999
     },
     {
-      "symbol": "BCAL",
-      "name": "BCAL",
-      "weight": 0.13999999999999999
+      "symbol": "FBIZ",
+      "name": "FBIZ",
+      "weight": 0.13
     },
     {
       "symbol": "CIVB",
       "name": "CIVB",
-      "weight": 0.13
-    },
-    {
-      "symbol": "TCBX",
-      "name": "TCBX",
       "weight": 0.13
     },
     {
@@ -809,8 +819,13 @@
       "weight": 0.13
     },
     {
-      "symbol": "FBIZ",
-      "name": "FBIZ",
+      "symbol": "NRIM",
+      "name": "NRIM",
+      "weight": 0.13
+    },
+    {
+      "symbol": "UNTY",
+      "name": "UNTY",
       "weight": 0.13
     },
     {
@@ -819,24 +834,9 @@
       "weight": 0.12
     },
     {
-      "symbol": "UNTY",
-      "name": "UNTY",
-      "weight": 0.12
-    },
-    {
-      "symbol": "NRIM",
-      "name": "NRIM",
-      "weight": 0.12
-    },
-    {
       "symbol": "COFS",
       "name": "COFS",
       "weight": 0.11
-    },
-    {
-      "symbol": "n/a",
-      "name": "n/a",
-      "weight": 0.06999999999999999
     }
   ]
 }
